@@ -134,7 +134,7 @@ export function Site({ page }: { page: SitePage }) {
           <LegacyHashRedirect routes={legacyRoutes} />
         </>
       )}
-      {/* small comment to test deploy */}
+      {/* small comment to test deploy with public repo */}
       <noscript>
         <style>
           {
