@@ -1,0 +1,2258 @@
+{
+  "versione": "bozza v4 · 26 novembre 2026 · idee e approfondimenti",
+  "sito": {
+    "tema": "editoriale",
+    "nome": "Altayr",
+    "titoloBrowser": "Altayr — Società di consulenza finanziaria e patrimoniale indipendente · Human Money Vision",
+    "descrizione": "Altayr, società di consulenza finanziaria e patrimoniale indipendente e Società Benefit a Treviso e Milano. Una guida per ogni scelta che conta, a partire dalla tua visione.",
+    "indirizzoWeb": "https://altayr.it",
+    "immagineSocial": "immagini/hero-stella.jpg",
+    "logo": "immagini/logo-altayr.svg",
+    "ctaTesto": "Richiedi un incontro riservato",
+    "ctaLink": "#incontriamoci",
+    "sedi": [
+      {
+        "citta": "Treviso",
+        "indirizzo": "Piazza Sant’Andrea 5D"
+      },
+      {
+        "citta": "Milano",
+        "indirizzo": "Via Pastrengo 14"
+      }
+    ],
+    "contatti": "Numero Verde 800 771 638 · <br>Telefono 02 211 198 08<br>info@altayr.it",
+    "notaLegale": "Altayr SCF S.r.l. Società Benefit · Società di consulenza finanziaria indipendente iscritta all’Albo unico dei consulenti finanziari (OCF), sezione Società di consulenza finanziaria, delibera n. 2966 del 23/04/2026 · Remunerata esclusivamente dai clienti, a parcella (fee-only) · Sedi operative: Treviso, Piazza Sant’Andrea 5D · Milano, Via Pastrengo 14 · P.IVA IT14406860966 · altayr@pec.it",
+    "linkLegali": [
+      {
+        "testo": "Informativa precontrattuale",
+        "link": "https://altayr.it/wp-content/uploads/2026/06/INFORMATIVA-PRECONTRATTUALE.pdf"
+      },
+      {
+        "testo": "Rischi di sostenibilità",
+        "link": "https://altayr.it/wp-content/uploads/2026/06/INFORMATIVA-SUI-RISCHI-DI-SOSTENIBILITA.pdf"
+      },
+      {
+        "testo": "ACF",
+        "link": "https://altayr.it/wp-content/uploads/2026/06/ACF.pdf"
+      },
+      {
+        "testo": "Privacy",
+        "link": "https://contatti.altayr.it/legal/altayr/privacy"
+      },
+      {
+        "testo": "Cookie policy",
+        "link": "https://www.iubenda.com/privacy-policy/77840561/cookie-policy"
+      }
+    ],
+    "linkPiede": [
+      {
+        "testo": "Come siamo remunerati",
+        "link": "#metodo"
+      },
+      {
+        "testo": "Second Opinion",
+        "link": "#second-opinion"
+      },
+      {
+        "testo": "Idee e approfondimenti",
+        "link": "#approfondimenti",
+        "visibile": false
+      },
+      {
+        "testo": "Entra in Altayr, per i colleghi",
+        "link": "#incontriamoci",
+        "visibile": false
+      }
+    ],
+    "fraseFinale": "Altayr, <em>dalla tua storia verso il tuo futuro</em>",
+    "alias": {
+      "consulenza-finanziaria": "metodo",
+      "come-lavoriamo": "metodo",
+      "le-persone": "chi-siamo",
+      "capire": "approfondimenti"
+    },
+    "mostraEditor": false
+  },
+  "pagine": [
+    {
+      "id": "home",
+      "titolo": "Home",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "hero",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Società di consulenza finanziaria e patrimoniale indipendente",
+          "titolo": "C’è una vita dentro<br>il tuo patrimonio.<br><em>La tua.</em>",
+          "testo": "Una guida indipendente per ogni scelta che conta.",
+          "testoEsteso": "Affianchiamo chi ha costruito o custodisce un patrimonio rilevante nella sua protezione, pianificazione e trasmissione — a partire dalla sua visione, senza conflitti d’interesse e nella massima riservatezza.",
+          "bottone": "Richiedi un incontro riservato",
+          "notaBottone": "Entro 24 ore ti contatta un Partner di Altayr. Un primo incontro senza costi per ascoltare la tua situazione attuale, chiarire le priorità e valutare insieme i prossimi passi.",
+          "link": "#incontriamoci",
+          "link2Testo": "Scopri come lavoriamo",
+          "link2": "#metodo",
+          "riquadro": "",
+          "riquadroFirma": "",
+          "badge": "immagini/badge-citywire-2026-luca.png",
+          "badgeLink": "https://www.youtube.com/watch?v=I_UIvo12NE4",
+          "badgeAlt": "Citywire Wealth Awards Winner 2026 · Consulente Autonomo dell’Anno · Luca Zanata",
+          "piedeSinistra": "Albo OCF<br><span>Delibera n. 2966 del 23/04/2026</span> | Società Benefit<br>{loghi} | Certificazioni<br><span><a href=\"https://eu.credential.net/4757fec6-bf78-4b98-9f75-0d89dea3df4a\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Credenziale ufficiale CFP®, verificabile\">Luca Zanata, CFP®</a> · <a href=\"https://www.credential.net/d1e5779b-573b-4182-8b6b-7ed0e5090edb\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Credenziale ufficiale CFA Institute, verificabile\">Marco Andolfo, CFA</a></span> | Riconoscimenti<br>{badge} | Persone. Valore. Tempo.",
+          "piedeDestra": "Treviso · Milano<br>Nella tua città · Videoconferenza",
+          "immagine": "immagini/hero-stella.jpg",
+          "didascalia": "Fig. 1 — Altair (α Aquilae): una stella, una direzione",
+          "loghi": [
+            {
+              "nome": "Fondazione Tutti Contiamo",
+              "immagine": "immagini/logo-fondazione-tutti-contiamo.png",
+              "link": "[link da inserire]"
+            },
+            {
+              "nome": "[Nome del secondo logo]",
+              "immagine": "immagini/logo-cuore.png",
+              "link": "[link da inserire]"
+            }
+          ]
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Per chi è Altayr",
+          "titolo": "I momenti in cui un patrimonio chiede una <em>nuova direzione</em>.",
+          "intro": "La riservatezza è alla base del nostro lavoro: non pubblichiamo recensioni né testimonianze, ma raccontiamo le situazioni concrete in cui affianchiamo ogni giorno imprenditori, famiglie e detentori di patrimoni rilevanti.",
+          "stile": "riquadri",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "01 · Oltre l’impresa",
+              "titolo": "Quando l’azienda diventa <em>liquidità</em>.",
+              "testo": "<strong>La cessione di un’azienda, di quote societarie o di un immobile storico.</strong>Per anni la ricchezza ha avuto un unico indirizzo e un ritmo noto. Dopo la firma, tutto cambia forma e arrivano decine di proposte: ti affianchiamo nel governare questo passaggio con lucidità, trasformando il capitale in una struttura solida che rispecchi la tua nuova fase di vita.",
+              "linkTesto": "Approfondisci →",
+              "link": "#vendita-azienda"
+            },
+            {
+              "etichetta": "02 · Continuità",
+              "titolo": "Un patrimonio costruito da altri, da far diventare <em>tuo</em>.",
+              "testo": "<strong>Ricevere un’eredità o preparare il passaggio generazionale.</strong>Ogni ricchezza porta con sé una storia, ma ha bisogno di una direzione presente. Ti aiutiamo a comprendere e riorganizzare un patrimonio ricevuto secondo i tuoi valori — oppure a disegnare per tempo regole chiare affinché attraversi le generazioni senza fratture.",
+              "linkTesto": "Approfondisci →",
+              "link": "#eredita"
+            },
+            {
+              "etichetta": "03 · Tutela",
+              "titolo": "Mettere al sicuro ciò che conta, <em>prima</em>.",
+              "testo": "<strong>Proteggere la famiglia e il patrimonio personale dai rischi.</strong>La vera serenità non nasce dalla speranza che non accada nulla, ma dalla certezza di aver costruito gli argini giusti. Insieme ai tuoi legali e fiscalisti strutturiamo tutele giuridiche, patrimoniali e assicurative capaci di preservare il futuro di chi ami.",
+              "linkTesto": "Approfondisci →",
+              "link": "#protezione-famiglia"
+            },
+            {
+              "etichetta": "04 · Chiarezza",
+              "titolo": "Capire se le scelte attuali servono davvero <em>te</em>.",
+              "testo": "<strong>Un secondo sguardo indipendente su portafogli, polizze e costi.</strong>Quando il patrimonio cresce, aumentano gli interlocutori e si stratificano strumenti spesso opachi. Analizziamo con rigore oggettivo ciò che hai già in essere — portando alla luce costi nascosti, sovrapposizioni e rischi incoerenti con i tuoi obiettivi reali.",
+              "linkTesto": "Approfondisci →",
+              "link": "#second-opinion"
+            },
+            {
+              "etichetta": "05 · Libertà",
+              "titolo": "Quando il patrimonio deve sostenere il <em>presente</em>.",
+              "testo": "<strong>Passare dall’accumulo alla rendita senza intaccare la solidità.</strong>Smettere di lavorare o rallentare il ritmo cambia il ruolo del denaro: da riserva per il domani diventa risorsa per vivere oggi. Costruiamo un nuovo equilibrio fatto di flussi prevedibili, fiscalmente efficienti e pensati per restituirti piena libertà sul tuo tempo.",
+              "linkTesto": "Approfondisci →",
+              "link": "#vivere-di-rendita"
+            },
+            {
+              "etichetta": "06 · Architettura",
+              "titolo": "Dare struttura a ciò che è cresciuto <em>nel tempo</em>.",
+              "testo": "<strong>Trasformare un insieme di scelte singole in un patrimonio organico.</strong>Con gli anni si accumulano conti, immobili, partecipazioni e strumenti finanziari nati in momenti diversi. Ti aiutiamo a rileggerli come un unico ecosistema, eliminando le inefficienze e allineando ogni risorsa ai tuoi obiettivi futuri.",
+              "linkTesto": "Approfondisci →",
+              "link": "#patrimoni-frammentati"
+            }
+          ],
+          "chiusuraTitolo": "Ogni percorso inizia dalle priorità.",
+          "chiusura": "Non serve avere già tutte le risposte. Partiamo dall’ascolto di ciò che oggi chiede più attenzione, nella tua vita o nella tua impresa, per fare chiarezza e aiutarti a decidere.",
+          "bottone": "Richiedi un incontro riservato",
+          "notaBottone": "Entro 24 ore ti contatta un Partner di Altayr. Un primo incontro senza costi per ascoltare la tua situazione attuale, chiarire le priorità e valutare insieme i prossimi passi.",
+          "bottoneLink": "#incontriamoci",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "visione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "La filosofia di Altayr",
+          "titolo": "Human Money Vision.",
+          "intro": "È il nostro modo di riportare ogni decisione a ciò che le dà significato.",
+          "immagine": "immagini/oro-human-money-vision.jpg",
+          "bannerMotto": "Persone. Valore. Tempo. — Prima l’essere umano, poi lo strumento.",
+          "items": [
+            {
+              "parola": "Human.",
+              "titolo": "Prima, la persona.",
+              "testo": "Una storia, relazioni, responsabilità, desideri, paure, convinzioni. Per comprenderla bisogna ascoltare prima di proporre."
+            },
+            {
+              "parola": "Money.",
+              "titolo": "Poi, le risorse.",
+              "testo": "Il denaro, in sé, è neutro: può dare forma a un progetto o alimentare una paura. Il suo significato dipende dalla vita nella quale entra."
+            },
+            {
+              "parola": "Vision.",
+              "titolo": "Infine, la direzione. La tua.",
+              "testo": "Che cosa vuoi proteggere? Che cosa desideri ancora costruire? Che cosa vuoi lasciare? E soprattutto: che cosa merita il tempo della tua vita?"
+            }
+          ],
+          "chiusura": "La vera ricchezza è la libertà di scegliere. E il privilegio di <em>possedere senza essere posseduti</em>.",
+          "linkTesto": "La Human Money Vision, parola per parola →",
+          "link": "#human-money-vision"
+        },
+        {
+          "tipo": "persone",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Chi guida Altayr",
+          "titolo": "Competenze diverse, una visione condivisa.",
+          "intro": "",
+          "items": [
+            {
+              "nome": "Luca Zanata",
+              "titoli": "CFP®",
+              "ruolo": "Socio fondatore e amministratore · Pianificazione Finanziaria e Patrimoniale",
+              "testo": "Dal 1995 accanto a imprenditori e famiglie nella protezione e pianificazione del patrimonio. Consulente Finanziario Autonomo dell’Anno ai Citywire Italia Wealth Awards 2026.",
+              "immagine": "immagini/luca-zanata.jpg",
+              "linkedin": "https://www.linkedin.com/in/luca-zanata/",
+              "credenziale": "https://eu.credential.net/4757fec6-bf78-4b98-9f75-0d89dea3df4a",
+              "credenzialeImmagine": "",
+              "credenzialeTesto": "CFP® · verifica"
+            },
+            {
+              "nome": "Marco Andolfo",
+              "titoli": "CFA®",
+              "ruolo": "Socio cofondatore e amministratore · Pianificazione Previdenziale, Private Markets, M&A e Corporate Finance",
+              "testo": "Venticinque anni tra wealth management, asset management e corporate finance; guida l’analisi quantitativa e il controllo dei rischi.",
+              "immagine": "immagini/marco-andolfo.jpg",
+              "linkedin": "https://www.linkedin.com/in/marco-andolfo-cfa%C2%AE-abb7bb151",
+              "credenziale": "https://www.credential.net/d1e5779b-573b-4182-8b6b-7ed0e5090edb",
+              "credenzialeImmagine": "https://api.accredible.com/v1/credentials/7z2vom3t/artifact/badge",
+              "credenzialeTesto": "CFA® charterholder dal 2006 · verifica"
+            }
+          ],
+          "linkTesto": "Conosci il team →",
+          "link": "#chi-siamo",
+          "variante": "compatta"
+        },
+        {
+          "tipo": "professionisti",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Perché Altayr",
+          "titolo": "Tanti interlocutori. Una guida.<br>Un protagonista: <em>tu</em>.",
+          "intro": "Puoi fidarti di tanti professionisti, ma la vera domanda è",
+          "ruoli": "Commercialista, Avvocato, Notaio, Banche, Assicuratore, Gestori",
+          "centro": "Chi tiene insieme tutto?",
+          "colonnaSinistra": "Ogni specialista presidia con rigore il proprio ambito, ma nessuno ha mandato per governare l’insieme. Così resta scoperto ciò che conta di più: verificare se una scelta tecnicamente impeccabile sia coerente con la tua storia, misurarne gli effetti sulle altre aree del patrimonio e ricondurre ogni parere divergente a un unico criterio guida — l’obiettivo che hai scelto per te e per la tua famiglia.",
+          "colonnaDestra": "Al crescere del patrimonio crescono le responsabilità: si delegano le competenze, ma non la responsabilità di dare loro una direzione. Altayr nasce per questo: per far dialogare le diverse competenze dentro una direzione comune — la tua — con piena indipendenza, restituendoti tempo per ciò che conta davvero.",
+          "schemaAltayr": "",
+          "schemaTu": "",
+          "linkTesto": "Scopri gli ambiti di consulenza →",
+          "link": "#servizi",
+          "pilastriTitolo": "Dalla tua stessa parte del tavolo.",
+          "items": [
+            {
+              "etichetta": "01",
+              "titolo": "Indipendenza, senza conflitti d’interesse",
+              "testo": "Siamo remunerati soltanto da te: nessuna commissione, incentivo o retrocessione da banche, reti o società di gestione, nessun prodotto di casa da collocare. I tuoi capitali restano presso le banche di tua fiducia, intestati a te."
+            },
+            {
+              "etichetta": "02",
+              "titolo": "Una visione d’insieme",
+              "testo": "Banche, immobili, partecipazioni, professionisti che non dialogano tra loro. Affianchiamo il tuo commercialista, il tuo avvocato e il tuo notaio perché ogni scelta finanziaria sia coerente con gli equilibri fiscali, societari e familiari."
+            },
+            {
+              "etichetta": "03",
+              "titolo": "Protezione prima ancora del rendimento",
+              "testo": "La ricchezza si costruisce concentrando il rischio; si preserva proteggendola e diversificandola con metodo. Il nostro primo compito è evitare gli errori irreversibili: costi occulti, concentrazioni eccessive, passaggi generazionali non pianificati."
+            },
+            {
+              "etichetta": "04",
+              "titolo": "Tempo e lucidità per le scelte che contano",
+              "testo": "Ci occupiamo noi dell’analisi e del monitoraggio, anche nelle fasi di discontinuità dei mercati o dell’impresa, per restituirti tempo e serenità decisionale per la tua azienda, la tua famiglia e i tuoi progetti."
+            }
+          ],
+          "reteGuida": "Altayr",
+          "reteCentro": "tu",
+          "reteCentroNota": "la tua direzione",
+          "manifestoTitolo": "Un solo interesse: <em>il tuo</em>.",
+          "manifestoTesto": "La vita è tua. Le decisioni sono tue.<br>La responsabilità di guidarti nelle scelte è nostra.",
+          "manifestoAnafore": "<p>Anche quando significa farti una domanda che non ti aspettavi.</p><p>Anche quando sarebbe più semplice confermare ciò che avevi già deciso.</p><p>Anche quando la scelta migliore è lasciare le cose esattamente come sono.</p>",
+          "manifestoChiusura": "Perché chi ti affianca nelle scelte patrimoniali deve potersi permettere di dirti ciò che pensa davvero."
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Il primo passo",
+          "titolo": "Prima della scelta, <em>la fiducia</em>.",
+          "testo": "<p>Una relazione solida e duratura si costruisce in tre passaggi:</p><ul><li><strong>Condividere</strong> la propria storia, i progetti e le preoccupazioni in uno spazio riservato.</li><li><strong>Comprendere</strong> il quadro d’insieme senza giudizi, per costruire piena consapevolezza.</li><li><strong>Costruire fiducia</strong> attraverso i fatti, prima ancora di prendere qualsiasi decisione.</li></ul><p>Nel mondo della consulenza finanziaria indipendente la fiducia si traduce nella parola “raccomandazione”. Che non è un semplice consiglio, ma una forma di responsabilità condivisa: non ti chiedo solo di fare bene, ti chiedo di avere cura di ciò che ti sto affidando.</p>",
+          "citazione": "",
+          "chiusura": "",
+          "immagine": "immagini/filo-a-piombo.jpg",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "modulo",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "E quindi?",
+          "titolo": "Il metodo fa la differenza.<br>Un rapporto si costruisce <em>di persona</em>.",
+          "testo": "<p>Il metodo è importante, ma non può sostituire ciò da cui, per noi, comincia tutto: <strong>un incontro</strong>.</p><p>Ci prendiamo il tempo per un confronto presso le nostre sedi, nella tua città o in videoconferenza riservata. Tu ci racconti la tua storia e che cosa vorresti rendere possibile; noi ascoltiamo, facciamo domande e condividiamo con franchezza ciò che vediamo — anche quando riteniamo che tu non abbia bisogno di noi.</p><p>Perché affidare un ruolo chiave nelle proprie scelte patrimoniali è una decisione importante, che merita il giusto spazio di ascolto e di verifica.</p>",
+          "immagine": "",
+          "indirizzi": "",
+          "moduloTitolo": "Richiedi un incontro riservato",
+          "moduloTesto": "Entro 24 ore ti contatta un Partner di Altayr. Un primo incontro senza costi per ascoltare la tua situazione attuale, chiarire le priorità e valutare insieme i prossimi passi.",
+          "campi": "Nome, Cognome, Email, Telefono",
+          "modalita": "Telefonata riservata, Messaggio WhatsApp per concordare l’orario, Email riservata",
+          "quando": "Mattina, Pausa pranzo, Pomeriggio, Sera",
+          "ambito": "Pianificazione complessiva del patrimonio, Second Opinion sui portafogli e sui costi attuali, Cessione d’azienda o eventi di liquidità, Passaggio generazionale e tutela della famiglia, Pianificazione della rendita e ritiro dall’attività, Coordinamento tra più banche e consolidamento, Strutturazione di un family office o investimenti privati, Altro / Preferisco parlarne a voce",
+          "provenienza": "Me ne ha parlato una persona, Ricerca su Google, Un’intelligenza artificiale, Social / LinkedIn, Citywire o stampa, Un evento Altayr, Altro",
+          "bottone": "Richiedi un incontro riservato",
+          "nota": "<a href=\"https://contatti.altayr.it/legal/altayr/privacy\" target=\"_blank\" rel=\"noopener\">Consenso e informativa privacy</a>",
+          "grazie": "Grazie. La tua richiesta è stata registrata: il team di Altayr la sta assegnando al Partner più indicato, che ti contatterà personalmente entro 24 ore. (Bozza: il modulo non invia ancora nulla.)",
+          "volti": "",
+          "voltiTesto": ""
+        },
+        {
+          "tipo": "prove",
+          "sfondo": "scuro",
+          "visibile": false,
+          "items": [
+            {
+              "titolo": "Approccio integrato",
+              "testo": "Come società di consulenza finanziaria, affianchiamo te e la tua famiglia nel pianificare, coordinare e orientare ogni dimensione del patrimonio — finanziaria, immobiliare, d’impresa e previdenziale."
+            },
+            {
+              "titolo": "Competenza certificata",
+              "testo": "CFP® Certified Financial Planner e CFA® Chartered Financial Analyst, con i registri collegati."
+            },
+            {
+              "titolo": "Fiducia verificabile",
+              "testo": "Relazioni costruite nel tempo, dove la fiducia non si chiede, si merita, una scelta alla volta.<br><br><strong>84 recensioni su Google, 5,0</strong><br>Scheda di Luca Zanata, rilevazione del 3 novembre 2026 [collegamento alla scheda]"
+            }
+          ]
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "chiaro",
+          "visibile": false,
+          "eyebrow": "Momenti di passaggio",
+          "titolo": "Quando un patrimonio cambia forma.",
+          "intro": "Ci sono momenti in cui le decisioni arrivano tutte insieme. È lì che un secondo sguardo sull’insieme vale di più. Si può cominciare anche da una parte.",
+          "stile": "riquadri",
+          "colonne": "4",
+          "items": [
+            {
+              "etichetta": "",
+              "titolo": "Hai venduto l’azienda",
+              "testo": "Quello che era impresa diventa liquidità, e arrivano molte proposte.",
+              "linkTesto": "Approfondisci →",
+              "link": "#vendita-azienda"
+            },
+            {
+              "etichetta": "",
+              "titolo": "Hai ricevuto un’eredità",
+              "testo": "Un patrimonio costruito da altri, da far diventare tuo.",
+              "linkTesto": "[Pagina da scrivere]",
+              "link": "#capire"
+            },
+            {
+              "etichetta": "",
+              "titolo": "Quando il lavoro lascia spazio al resto",
+              "testo": "Il patrimonio passa da riserva per il futuro a risorsa per il presente. Serve un nuovo equilibrio.",
+              "linkTesto": "[Pagina da scrivere]",
+              "link": "#capire"
+            },
+            {
+              "etichetta": "",
+              "titolo": "Vuoi proteggere chi ami",
+              "testo": "Mettere al sicuro la serenità della tua famiglia e sostenerla nel tempo.",
+              "linkTesto": "[Pagina da scrivere]",
+              "link": "#capire"
+            }
+          ]
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "scuro",
+          "visibile": false,
+          "eyebrow": "il nostro modello di servizio",
+          "titolo": "Una questione di interessi, <em>i tuoi</em>.",
+          "testo": "<p>La vita è tua. Le decisioni sono tue. La responsabilità di guidarti nelle scelte è nostra.</p><p>Anche quando significa farti una domanda che non ti aspettavi. Anche quando sarebbe più semplice confermare ciò che avevi già deciso. Anche quando la scelta migliore è lasciare le cose esattamente come sono.</p><p>Per questo la nostra remunerazione viene soltanto da te, e il tuo patrimonio rimane custodito presso gli intermediari che scegli.</p>",
+          "citazione": "Chi ti aiuta a decidere deve potersi permettere di dirti ciò che pensa davvero.",
+          "chiusura": "",
+          "immagine": "immagini/filo-a-piombo.jpg",
+          "lato": "destra",
+          "linkTesto": "Come siamo remunerati →",
+          "link": "#come-lavoriamo"
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "crema",
+          "visibile": false,
+          "eyebrow": "Il primo passo è una conversazione",
+          "titolo": "E quindi?",
+          "testo": "<p>Se sei arrivato fin qui, ancora non sappiamo se Altayr sia la scelta giusta per te. E tu ancora non sai se affideresti a noi qualcosa che ha richiesto anni per essere costruito. È giusto così.</p><p>Ci sediamo allo stesso tavolo. Tu ci racconti dove sei e che cosa hai costruito. Noi ascoltiamo, facciamo domande e ti diciamo ciò che vediamo, anche se la risposta fosse che non hai bisogno di noi. Poi decidiamo entrambi se esistono le condizioni per continuare.</p>",
+          "riquadroTitolo": "Dedichiamo tempo<br>a ciò che conta per te.",
+          "riquadroTesto": "",
+          "bottone": "Sediamoci allo stesso tavolo",
+          "link": "#incontriamoci",
+          "nota": "",
+          "volti": "",
+          "voltiTesto": ""
+        },
+        {
+          "tipo": "prove",
+          "sfondo": "chiaro",
+          "visibile": false,
+          "items": [
+            {
+              "titolo": "[N] professionisti",
+              "testo": "Consulenti, analisti e specialisti, tra Treviso e Milano"
+            },
+            {
+              "titolo": "2 sedi",
+              "testo": "Treviso, Piazza Sant’Andrea 5D. Milano, Via Pastrengo 14"
+            },
+            {
+              "titolo": "[N] famiglie",
+              "testo": "Seguite con continuità [dato da verificare con la compliance]"
+            },
+            {
+              "titolo": "Dal 1995",
+              "testo": "Trent’anni di consulenza patrimoniale: rapporti che durano nel tempo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "human-money-vision",
+      "titolo": "Human Money Vision",
+      "menu": true,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Human Money Vision",
+          "titolo": "Prima la persona. <em>Poi il patrimonio.</em>",
+          "testo": "Lo hai costruito tu, oppure lo hai ricevuto, difeso e portato più lontano. Non importa da dove parti: conta dove vuoi arrivare. La Human Money Vision è il modo in cui riportiamo ogni decisione a ciò che le dà significato.",
+          "meta": ""
+        },
+        {
+          "tipo": "visione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "",
+          "intro": "",
+          "immagine": "immagini/oro-human-money-vision.jpg",
+          "items": [
+            {
+              "parola": "Human.",
+              "titolo": "Prima, la persona.",
+              "testo": "Una storia, relazioni, responsabilità, desideri, paure, convinzioni. Per comprenderla bisogna ascoltare prima di proporre."
+            },
+            {
+              "parola": "Money.",
+              "titolo": "Poi, le risorse.",
+              "testo": "Il denaro, in sé, è neutro: può dare forma a un progetto o alimentare una paura. Il suo significato dipende dalla vita nella quale entra."
+            },
+            {
+              "parola": "Vision.",
+              "titolo": "Infine, la direzione. La tua.",
+              "testo": "Che cosa vuoi proteggere? Che cosa desideri ancora costruire? Che cosa vuoi lasciare? E soprattutto: che cosa merita il tempo della tua vita?"
+            }
+          ],
+          "chiusura": "La vera ricchezza è la libertà di scegliere. E il privilegio di <em>possedere senza essere posseduti</em>.",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Possibilità · Consapevolezza · Direzione",
+          "titolo": "Quando puoi scegliere, la domanda diventa <em>dove vuoi andare</em>.",
+          "testo": "<p>Più il patrimonio cresce, più aumenta il numero delle persone che gli stanno intorno, e a un certo punto può diventare difficile distinguere:</p><blockquote class=\"cit\">chi sta guardando ciò che possiedi e chi sta guardando te.</blockquote><p>Per questo, prima di parlare del tuo patrimonio, vorremmo capire al servizio di quale progetto di vita debba essere.</p>",
+          "citazione": "",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Il tempo",
+          "titolo": "Il costo più importante<br>è <em>il tempo</em>.",
+          "testo": "<p>Ogni patrimonio ha costi visibili, che vanno misurati. Ma i più insidiosi sono quelli che si notano meno: un rischio più alto del necessario, liquidità senza una funzione precisa, strutture rimaste ferme mentre la famiglia o l’impresa cambiavano. Decisioni rimandate.</p><p>Non è una questione di colpe, ma di regole del gioco: le soluzioni proposte dipendono spesso da chi remunera l’intermediario, mentre chi investe segue con fiducia ciò che gli viene indicato.</p><p>Per questo, correggere un’inefficienza non è mai un esercizio contabile. È libertà di scegliere, capitale da trasmettere, un progetto che parte prima. <strong>Il denaro si può recuperare; gli anni trascorsi no.</strong></p>",
+          "citazione": "Che cosa vuoi rendere possibile con il patrimonio e il tempo che hai davanti?",
+          "chiusura": "",
+          "immagine": "immagini/tempo-anelli-hmv.jpg",
+          "lato": "sinistra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Tre domande",
+          "titolo": "Prima del “come”, definisci il <em>“cosa”</em>.",
+          "intro": "Ciò a cui dai priorità oggi traccia il perimetro del tuo domani.",
+          "stile": "domande",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "01 / Possibilità",
+              "titolo": "Cosa vuoi<br><em>rendere possibile</em>?",
+              "testo": "Un cambiamento di vita, un progetto personale, nuove opportunità per i tuoi figli.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "02 / Responsabilità",
+              "titolo": "Cosa vuoi<br><em>proteggere</em>?",
+              "testo": "La serenità di chi ami, ciò che hai costruito, la libertà di scegliere il tuo domani.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "03 / Continuità",
+              "titolo": "Cosa vuoi<br><em>lasciare</em>?",
+              "testo": "Risorse e possibilità per chi verrà dopo di te, insieme ai valori che vuoi custodire.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ]
+        },
+        {
+          "tipo": "confronto",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Human, prima di tutto",
+          "titolo": "Un algoritmo può dare una risposta. Solo una persona sa farti la <em>domanda</em> giusta.",
+          "intro": "Usiamo ogni giorno modelli quantitativi avanzati. Ma un calcolo non conosce la tua vita, e non risponde delle scelte che suggerisce.",
+          "colonnaA": "La tecnologia",
+          "colonnaB": "Il valore umano",
+          "righe": [
+            {
+              "voce": "",
+              "a": "Calcola.",
+              "b": "Comprende."
+            },
+            {
+              "voce": "",
+              "a": "Suggerisce.",
+              "b": "Si assume responsabilità."
+            },
+            {
+              "voce": "",
+              "a": "Analizza il presente.",
+              "b": "Considera il tuo percorso."
+            },
+            {
+              "voce": "",
+              "a": "Elabora risposte.",
+              "b": "Condivide le scelte."
+            }
+          ],
+          "evidenzia": "b"
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Società Benefit",
+          "titolo": "Riconoscersi.",
+          "testo": "<p>Persone, storie e patrimoni diversi. Lo stesso modo di guardare al futuro: più spazio ai sogni, più valore al tempo.</p><p>Per noi essere Società Benefit significa dare concretezza alla Human Money Vision, facendo sì che la crescita individuale possa creare nuove possibilità anche per altri. La chiamiamo <em>Crescita Felice</em>.</p><p class=\"nota\">Serate di gennaio, marzo e giugno 2025 e di ottobre 2026. [Foto e video delle serate] · [Relazione d’impatto, quando sarà pubblica]</p>",
+          "citazione": "",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Ti riconosci in queste pagine?",
+          "testo": "<p>Se sei in sintonia con la Human Money Vision, raccontaci la tua storia: a Treviso, a Milano, nella tua città o in videoconferenza riservata.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Raccontaci la tua storia",
+          "link": "#incontriamoci",
+          "nota": "",
+          "volti": "",
+          "voltiTesto": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "chiaro",
+          "visibile": false,
+          "eyebrow": "Il dilemma della scelta",
+          "titolo": "Saper scegliere è una disciplina.",
+          "intro": "Quando prendi una decisione, il futuro smette di essere un’ipotesi e diventa realtà. Per questo la scelta poggia su tre pilastri.",
+          "stile": "riquadri",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "01",
+              "titolo": "Consapevolezza",
+              "testo": "Che cosa vorresti conoscere per sentirti più sicuro nel prendere le decisioni?",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "02",
+              "titolo": "Adattabilità",
+              "testo": "Sei disposto a cambiare idea e a mettere in discussione decisioni già prese?",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "03",
+              "titolo": "Lungimiranza",
+              "testo": "Riesci ad anticipare ciò che comprenderesti soltanto a scelta già compiuta?",
+              "linkTesto": "",
+              "link": ""
+            }
+          ]
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "scuro",
+          "visibile": false,
+          "eyebrow": "La voce che scegli di ascoltare",
+          "titolo": "Familiarità non è competenza.",
+          "testo": "<p>Quando cerchi una risposta, scegli davvero chi ascoltare, o cerchi qualcuno che confermi ciò che già pensi? Le nostre abitudini mentali ci portano verso ciò che conosciamo e ci rassicura.</p><p>Il rischio è confondere la competenza con la familiarità, e la conferma con la consapevolezza.</p>",
+          "citazione": "Una buona decisione nasce da chi ti aiuta a vedere ciò che ancora non avevi considerato.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "servizi",
+      "titolo": "Ambiti di consulenza",
+      "menu": true,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Ambiti di consulenza",
+          "titolo": "Strategia e governo del patrimonio, <em>senza conflitti d’interesse</em>.",
+          "testo": "Affianchiamo imprenditori, famiglie e chi custodisce un patrimonio rilevante nella definizione dell’asset allocation, nell’analisi critica dei portafogli, nella gestione della liquidità d’impresa e nel passaggio generazionale. Un unico interlocutore fiduciario per proteggere, far crescere e trasmettere il patrimonio nel tempo.",
+          "meta": "",
+          "linkTesto": "Come siamo remunerati →",
+          "link": "#metodo"
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "01 · Investimenti e portafogli",
+          "titolo": "Pianificazione e consulenza sugli investimenti.",
+          "intro": "Il nucleo regolamentato della nostra attività: protezione del capitale e allocazione coerente con gli obiettivi patrimoniali di lungo periodo.",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Consulenza finanziaria indipendente",
+              "testo": "Costruzione e monitoraggio continuo del portafoglio, in totale assenza di prodotti proprietari e retrocessioni: operiamo esclusivamente su mandato e a parcella (fee-only), sotto la vigilanza dell’Organismo di vigilanza e tenuta dell’Albo unico dei consulenti finanziari (OCF).",
+              "link": ""
+            },
+            {
+              "titolo": "Asset allocation strategica e IPS",
+              "testo": "Formalizzazione di una politica d’investimento scritta (Investment Policy Statement) che definisce regole oggettive, perimetro di rischio e disciplina decisionale nel tempo. L’IPS è parte del P.C.P.©, il metodo con cui guardiamo l’intero patrimonio →",
+              "link": "#metodo"
+            },
+            {
+              "titolo": "Analisi dei portafogli e dei costi",
+              "testo": "Diagnosi indipendente dei portafogli e dei mandati esistenti per individuare inefficienze, sovrapposizioni e costi impliciti che erodono il rendimento reale.",
+              "link": ""
+            },
+            {
+              "titolo": "Selezione e presidio degli intermediari",
+              "testo": "Valutazione oggettiva delle banche depositarie e dei mandati di gestione, affiancando il cliente nel dialogo tecnico e nella negoziazione delle condizioni con gli istituti.",
+              "link": ""
+            }
+          ],
+          "linkTesto": "Richiedi una Second Opinion indipendente →",
+          "link": "#second-opinion"
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "02 · Wealth planning",
+          "titolo": "Architettura patrimoniale e passaggio generazionale.",
+          "intro": "Il wealth planning tiene insieme la tutela giuridica, fiscale e familiare del patrimonio, per preservare nel tempo la continuità della ricchezza e dell’impresa.",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Passaggio generazionale e family governance",
+              "testo": "Strutturazione della continuità tra generazioni attraverso patti di famiglia, regole di governance e percorsi di coinvolgimento degli eredi nella gestione del patrimonio.",
+              "link": ""
+            },
+            {
+              "titolo": "Protezione del patrimonio",
+              "testo": "Mappatura dei rischi personali, professionali e d’impresa e individuazione degli istituti di tutela più idonei — holding, trust, mandati fiduciari e soluzioni assicurative — in stretto coordinamento con i tuoi legali e fiscalisti.",
+              "link": ""
+            },
+            {
+              "titolo": "Pianificazione previdenziale e flussi futuri",
+              "testo": "Analisi delle posizioni previdenziali e strutturazione di flussi di rendita sostenibili per garantire autonomia finanziaria nelle fasi di transizione lavorativa o imprenditoriale.",
+              "link": ""
+            }
+          ],
+          "linkTesto": "Approfondisci la pianificazione patrimoniale →",
+          "link": "#eredita"
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "03 · Corporate finance e private markets",
+          "titolo": "M&A, corporate finance e mercati privati.",
+          "intro": "Affiancamento strategico nei momenti di discontinuità aziendale, nella gestione della liquidità d’impresa e nell’accesso all’economia reale.",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Operazioni straordinarie e cessione d’impresa",
+              "testo": "Preparazione dell’assetto patrimoniale prima di un’operazione di M&A e pianificazione strategica della liquidità generata dalla vendita dell’azienda.",
+              "link": ""
+            },
+            {
+              "titolo": "Private markets e club deal",
+              "testo": "Analisi, due diligence e selezione indipendente di opportunità nei mercati privati — private equity, venture capital, private debt e coinvestimenti diretti — prive di conflitti d’interesse distributivi.",
+              "link": ""
+            },
+            {
+              "titolo": "Struttura finanziaria e credito",
+              "testo": "Valutazione dell’equilibrio finanziario personale e della holding, ottimizzazione dell’uso della leva e affiancamento tecnico nel confronto con il sistema bancario.",
+              "link": ""
+            }
+          ],
+          "linkTesto": "Esplora la consulenza post-cessione →",
+          "link": "#vendita-azienda"
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "04 · Family office",
+          "titolo": "Family office advisory e reporting consolidato.",
+          "intro": "Struttura, controllo e visione unitaria per patrimoni complessi, articolati su più banche e asset class.",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Single family office e virtual family office",
+              "testo": "Progettazione, organizzazione e affiancamento operativo per famiglie imprenditoriali che intendono istituire o riorganizzare il proprio family office.",
+              "link": ""
+            },
+            {
+              "titolo": "Digital family office",
+              "testo": "Un ambiente digitale riservato per aggregare e monitorare in tempo reale l’intero patrimonio — finanziario, immobiliare e societario — attraverso una rendicontazione consolidata.",
+              "link": ""
+            }
+          ],
+          "linkTesto": "Scopri il consolidamento multi-banca →",
+          "link": "#patrimoni-frammentati"
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Il rapporto",
+          "titolo": "Due forme di mandato, <em>lo stesso rigore</em>.",
+          "intro": "",
+          "stile": "riquadri",
+          "colonne": "2",
+          "items": [
+            {
+              "etichetta": "01 · Mandato continuativo",
+              "titolo": "Governance strategica nel tempo",
+              "testo": "Un incarico fiduciario stabile, dedicato al presidio complessivo della ricchezza: comprende l’analisi costante, il monitoraggio dei portafogli e il coordinamento periodico tra le aree patrimoniali, familiari e d’impresa.",
+              "linkTesto": "Scopri il metodo P.C.P.© →",
+              "link": "#metodo"
+            },
+            {
+              "etichetta": "02 · Incarico specifico",
+              "titolo": "Consulenza mirata su passaggi strategici",
+              "testo": "Un mandato circoscritto ad alto contenuto tecnico, pensato per affrontare singole decisioni rilevanti: la diagnosi indipendente dei portafogli esistenti, la pianificazione pre o post cessione aziendale, un passaggio generazionale o la strutturazione di un family office.",
+              "linkTesto": "Richiedi una Second Opinion →",
+              "link": "#second-opinion"
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Richiedi un incontro riservato",
+          "testo": "<p>Ogni area si può affrontare anche da sola, senza spostare nulla. A Treviso, a Milano, nella tua città o in videoconferenza riservata.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        }
+      ],
+      "descrizione": "I servizi di Altayr, società di consulenza finanziaria indipendente: investimenti, architettura patrimoniale e passaggio generazionale, finanza straordinaria, family office advisory."
+    },
+    {
+      "id": "metodo",
+      "titolo": "Il nostro modello",
+      "menu": true,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Il nostro modello",
+          "titolo": "P.C.P.©, il sistema operativo <em>del tuo patrimonio</em>.",
+          "testo": "Come un sistema operativo, il Piano di Consulenza Patrimoniale fa lavorare insieme tutte le parti del patrimonio — investimenti, immobili, impresa, famiglia — secondo le stesse regole e le stesse priorità. Una filosofia ha valore soltanto se cambia il modo in cui si prendono le decisioni.",
+          "meta": ""
+        },
+        {
+          "tipo": "passi",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Il metodo P.C.P.©",
+          "titolo": "Dalla complessità patrimoniale <em>alla chiarezza decisionale</em>.",
+          "testo": "Un patrimonio non è mai soltanto una somma di numeri: è il risultato di anni di lavoro, rischi d’impresa, legami familiari e responsabilità verso il futuro. Per questo non ha bisogno di più prodotti finanziari, ma di un ordine di priorità.<br><br>Il Piano di Consulenza Patrimoniale (P.C.P.©) è il metodo con cui Altayr ricompone un insieme frammentato in un’architettura scritta, leggibile e condivisa, per decidere con lucidità nelle fasi ordinarie come nei momenti di svolta.",
+          "immagine": "",
+          "items": [
+            {
+              "titolo": "Ascolto e ricognizione integrale",
+              "testo": "Prima di osservare i mercati, ascoltiamo la storia della famiglia e dell’impresa. Ricomponiamo l’intero patrimonio — liquidità, portafogli, immobili, partecipazioni, passività e coperture — affiancando ai numeri obiettivi personali, orizzonti temporali ed equilibri familiari.",
+              "ottieni": "La fotografia consolidata dell’intero patrimonio, in un unico quadro."
+            },
+            {
+              "titolo": "Analisi e diagnosi dei rischi",
+              "testo": "Misuriamo ciò che già esiste: costi impliciti, sovrapposizioni tra banche, concentrazioni e correlazioni con il rischio d’impresa. Con onestà intellettuale distinguiamo ciò che va preservato da ciò che richiede un intervento.",
+              "ottieni": "Che cosa funziona, che cosa non regge, che cosa può aspettare."
+            },
+            {
+              "titolo": "Architettura e Investment Policy Statement",
+              "testo": "Traduciamo l’analisi in una gerarchia ragionata delle decisioni e la formalizziamo nell’Investment Policy Statement (IPS): regole scritte di allocazione, rischio e liquidità. Le linee guida societarie e successorie nascono in coordinamento con il tuo commercialista, il tuo avvocato e il tuo notaio.",
+              "ottieni": "Il P.C.P.© scritto e l’IPS, con le decisioni in ordine di priorità."
+            },
+            {
+              "titolo": "Presidio continuativo e revisioni periodiche",
+              "testo": "Un piano ha valore solo se vive nel tempo. Con il monitoraggio costante, la rendicontazione consolidata su tutte le banche e gli incontri periodici con il tuo Partner di riferimento, verifichiamo che le scelte reggano all’evoluzione dei mercati, dell’azienda e della famiglia.",
+              "ottieni": "Revisioni periodiche e un rendiconto consolidato su tutte le banche."
+            }
+          ],
+          "linkTesto": "",
+          "link": "",
+          "tempi": "Le prime tre fasi richiedono di norma [X settimane]; le revisioni avvengono [ogni X mesi] e ogni volta che nella tua vita o nella tua impresa cambia qualcosa di importante.",
+          "tempiConfermati": false
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Che cosa ricevi",
+          "titolo": "Un documento scritto, <em>una responsabilità condivisa</em>.",
+          "testo": "<p>Al termine del percorso ricevi il fascicolo riservato del P.C.P.©: una mappa chiara e argomentata dell’intero patrimonio, discussa direttamente con te e, se lo desideri, con i tuoi consulenti di fiducia.</p><p>Non contiene proposte commerciali, ma una direzione precisa: che cosa fare, in quale ordine e perché — inclusa la libertà di dirti che, quando un assetto già funziona, la scelta migliore è non cambiare nulla.</p><p class=\"indice-tit\">Dentro il fascicolo</p><ol class=\"indice\"><li>La fotografia consolidata</li><li>Rischi e costi impliciti</li><li>Ciò che funziona, e va lasciato com’è</li><li>La gerarchia delle decisioni</li><li>L’Investment Policy Statement</li><li>Il calendario delle revisioni</li></ol>",
+          "citazione": "",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Remunerazione",
+          "titolo": "Come viene determinata la <em>parcella</em>.",
+          "intro": "Nella consulenza finanziaria indipendente (fee-only), la remunerazione è definita per iscritto prima dell’avvio del mandato ed è corrisposta esclusivamente dal cliente. Altayr non percepisce retrocessioni, commissioni di collocamento né incentivi da banche, società di gestione o compagnie assicurative: il compenso misura il valore della consulenza prestata, mai i prodotti sottoscritti.",
+          "stile": "riquadri",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "01",
+              "titolo": "Perimetro patrimoniale",
+              "testo": "Per i mandati continuativi, la parcella è calcolata per scaglioni decrescenti sul valore del patrimonio oggetto di consulenza, garantendo proporzionalità ed efficienza al crescere della dimensione patrimoniale.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "02",
+              "titolo": "Articolazione e complessità",
+              "testo": "Il compenso tiene conto della struttura complessiva dell’assetto familiare e societario: presenza di holding, partecipazioni d’impresa, patrimoni immobiliari, posizioni estere o esigenze di passaggio generazionale.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "03",
+              "titolo": "Natura dell’incarico",
+              "testo": "Distinguiamo con chiarezza tra il mandato fiduciario continuativo e gli incarichi specifici circoscritti — quali una Second Opinion sui portafogli o l’affiancamento in una cessione aziendale — per i quali viene concordato un onorario dedicato.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "confronto",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Le differenze rispetto al modello tradizionale",
+          "titolo": "Consulenza indipendente e distribuzione bancaria, <em>a confronto</em>.",
+          "intro": "",
+          "colonnaA": "Consulenza indipendente (fee-only)",
+          "colonnaB": "Distribuzione bancaria tradizionale",
+          "righe": [
+            {
+              "voce": "Fonte della remunerazione",
+              "a": "Esclusivamente il cliente, tramite parcella concordata per iscritto.",
+              "b": "Retrocessioni e margini incorporati nei prodotti collocati."
+            },
+            {
+              "voce": "Criterio di selezione",
+              "a": "Intero mercato istituzionale, a parità di convenienza per il cliente.",
+              "b": "Catalogo dell’intermediario o strumenti a maggiore marginalità."
+            },
+            {
+              "voce": "Visibilità dei costi",
+              "a": "Esplicita, tracciabile e documentata in ogni voce.",
+              "b": "Frammentata tra costi di ingresso, gestione e performance."
+            },
+            {
+              "voce": "Allineamento d’interessi",
+              "a": "Totale: il compenso è indipendente dalla movimentazione del portafoglio.",
+              "b": "Strutturalmente esposto al conflitto d’interesse commerciale."
+            }
+          ]
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Domande frequenti",
+          "titolo": "Le domande di chi deve <em>affidarsi</em>.",
+          "intro": "Non trovi la tua domanda? <a href=\"#incontriamoci\">Scrivici</a>: rispondiamo personalmente.",
+          "apribile": true,
+          "items": [
+            {
+              "titolo": "Che cos’è una Società di Consulenza Finanziaria indipendente (SCF) e come opera?",
+              "testo": "Una Società di Consulenza Finanziaria (SCF) è un intermediario autorizzato e vigilato dall’Organismo di vigilanza e tenuta dell’Albo unico dei consulenti finanziari (OCF) che presta consulenza in materia di investimenti in totale assenza di conflitti d’interesse. A differenza di banche e reti commerciali, una SCF non detiene i capitali dei clienti, non colloca prodotti finanziari propri e opera esclusivamente a parcella (fee-only), affiancando l’investitore nelle decisioni strategiche di asset allocation e controllo dei costi.",
+              "link": "",
+              "aperta": true
+            },
+            {
+              "titolo": "Qual è la differenza tra un Multi-Family Office, una SCF indipendente e una banca Private?",
+              "testo": "Una banca Private percepisce margini legati alla distribuzione di strumenti finanziari e polizze; un Multi-Family Office tradizionale si concentra spesso sul coordinamento amministrativo, legale e immobiliare del patrimonio familiare. Altayr integra il rigore regolamentato della consulenza finanziaria indipendente (fee-only) con l’approccio strutturato di un Multi-Family Office: governa l’intero assetto patrimoniale — finanziario, societario e familiare — coordinando banche depositarie, commercialisti, avvocati e notai senza alcun incentivo legato ai prodotti.",
+              "link": ""
+            },
+            {
+              "titolo": "Quanto costa un consulente finanziario indipendente e come funziona il modello fee-only?",
+              "testo": "Nel modello fee-only, la remunerazione è costituita esclusivamente da una parcella professionale concordata per iscritto con il cliente prima dell’avvio del mandato, commisurata alla complessità e al perimetro del patrimonio seguito. Altayr non percepisce retrocessioni, commissioni di collocamento né incentivi da banche, SGR o compagnie assicurative: in questo modo il costo della consulenza è trasparente e l’interesse dello studio coincide integralmente con la tutela e la crescita del patrimonio del cliente.",
+              "link": ""
+            },
+            {
+              "titolo": "Per gestire il patrimonio con Altayr devo spostare i capitali o cambiare banca?",
+              "testo": "No. Altayr non detiene mai liquidità né strumenti finanziari dei clienti. Il patrimonio resta intestato a te o alle tue holding e custodito presso le banche depositarie o gli istituti di tua fiducia. Altayr svolge il ruolo di guida strategica, analisi indipendente e negoziazione delle condizioni con gli intermediari, lasciando a te la piena titolarità e l’esecuzione delle operazioni.",
+              "link": ""
+            },
+            {
+              "titolo": "Qual è il patrimonio minimo richiesto per accedere ai servizi di Altayr?",
+              "testo": "Altayr affianca imprenditori, famiglie patrimonializzate e holding familiari con patrimoni finanziari e complessivi rilevanti, tipicamente a partire da situazioni che richiedono una visione consolidata su più banche, la pianificazione di operazioni straordinarie d’impresa o la strutturazione del passaggio generazionale. Ogni mandato viene comunque valutato in sede di primo confronto riservato in base alla complessità complessiva dell’assetto familiare e societario.",
+              "link": ""
+            },
+            {
+              "titolo": "Come funziona una Second Opinion indipendente sui portafogli e sulle gestioni patrimoniali?",
+              "testo": "La Second Opinion è un’analisi tecnica, oggettiva e riservata dei portafogli esistenti, delle gestioni patrimoniali e delle polizze detenute presso uno o più istituti bancari. Attraverso il protocollo proprietario P.C.P.©, Altayr evidenzia i costi impliciti, le sovrapposizioni di rischio, l’efficienza fiscale e la reale coerenza degli strumenti rispetto agli obiettivi dichiarati, fornendo un giudizio terzo privo di finalità commerciali.",
+              "link": ""
+            },
+            {
+              "titolo": "Come si coordina Altayr con commercialisti, avvocati, notai e banche depositarie?",
+              "testo": "Altayr è il punto di coordinamento del patrimonio. Nei momenti chiave — cessione d’azienda, operazioni di M&A, costituzione di holding o trust, patti di famiglia e passaggio generazionale — condividiamo la mappatura patrimoniale consolidata con i tuoi legali e fiscalisti di fiducia, affinché ogni scelta giuridica e fiscale sia allineata agli obiettivi finanziari di lungo periodo.",
+              "link": ""
+            },
+            {
+              "titolo": "Dove opera Altayr e come verificare l’iscrizione all’Albo OCF?",
+              "testo": "Altayr riceve su appuntamento nelle sedi di Treviso e Milano, presso la sede aziendale del cliente o in videoconferenza, operando con famiglie e imprenditori in tutto il Nord Italia e sul territorio nazionale. La società è regolarmente iscritta all’Albo unico dei consulenti finanziari tenuto dall’OCF, sezione Società di consulenza finanziaria, con delibera n. 2966 del 23/04/2026, verificabile pubblicamente sul registro ufficiale dell’Organismo.",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Hai altre domande? <em>Parliamone di persona.</em>",
+          "testo": "<p>Entro 24 ore ti contatta un Partner di Altayr. Un primo incontro senza costi per ascoltare la tua situazione attuale, chiarire le priorità e valutare insieme i prossimi passi.</p><p>A Treviso, a Milano, nella tua città o in videoconferenza riservata.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": false,
+          "eyebrow": "In sintesi",
+          "titolo": "Altayr, in tre fatti.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Iscritta all’Albo unico dei consulenti finanziari (OCF)",
+              "testo": "Altayr SCF S.r.l. Società Benefit è una società di consulenza finanziaria indipendente, iscritta all’Albo unico dei consulenti finanziari tenuto dall’OCF, sezione Società di consulenza finanziaria (delibera n. 2966 del 23/04/2026)."
+            },
+            {
+              "titolo": "Remunerata soltanto dai clienti: modello a parcella (fee-only)",
+              "testo": "Il compenso è una parcella concordata con il cliente. Nessun prodotto proprietario da collocare, nessuna commissione o retrocessione da banche, reti o società di gestione: per questo la consulenza non ha conflitti d’interesse legati alla vendita di prodotti."
+            },
+            {
+              "titolo": "Sedi operative a Treviso e Milano",
+              "testo": "Treviso, Piazza Sant’Andrea 5D · Milano, Via Pastrengo 14. Incontriamo i clienti in sede, nella loro città o in videoconferenza riservata."
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": false,
+          "eyebrow": "La domanda riguarda ciò che sta fra loro",
+          "titolo": "Chi fa dialogare le competenze?",
+          "testo": "<p>I professionisti che già hai conoscono te e la tua famiglia da anni e meritano la fiducia che hai costruito con loro. Fanno parte del patrimonio di relazioni che hai messo insieme nel tempo.</p><p>Chi conosce abbastanza bene la tua storia da capire se una soluzione tecnicamente corretta è anche quella giusta per te? Chi verifica le conseguenze che una decisione presa in un’area può produrre sulle altre? Chi, quando le opinioni divergono, riporta la decisione alla sua domanda originaria: che cosa stiamo cercando di ottenere?</p><p>Il nostro compito è far dialogare le loro competenze dentro una direzione comune, e assumerci la responsabilità che molto spesso rimane sulle spalle della persona che possiede il patrimonio.</p>",
+          "citazione": "",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "crema",
+          "visibile": false,
+          "eyebrow": "Una visione d’insieme",
+          "titolo": "Tutto il patrimonio, una sola direzione.",
+          "intro": "Un family office lavora per una famiglia sola. Un multi-family office mette lo stesso sguardo d’insieme a disposizione di più famiglie. [Perimetro dei servizi da verificare con la compliance]",
+          "stile": "riquadri",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "",
+              "titolo": "Investimenti",
+              "testo": "Raccomandazioni personalizzate sull’intero patrimonio finanziario, presso gli intermediari che scegli.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Impresa e partecipazioni",
+              "testo": "Il rapporto tra patrimonio personale e aziendale, le operazioni straordinarie, il dopo-vendita.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Immobili",
+              "testo": "Il peso del mattone nell’insieme: rendimento, liquidità, costi, passaggio.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Previdenza e coperture",
+              "testo": "Che cosa serve davvero, e che cosa è già coperto due volte.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Passaggio generazionale",
+              "testo": "Che cosa lasciare, a chi e quando, insieme al notaio e all’avvocato di fiducia.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Fiscalità",
+              "testo": "Le conseguenze fiscali di ogni scelta, verificate con il tuo commercialista.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ]
+        },
+        {
+          "tipo": "professionisti",
+          "sfondo": "scuro",
+          "visibile": false,
+          "eyebrow": "",
+          "titolo": "I tuoi professionisti restano. La direzione diventa <em>una</em>.",
+          "intro": "",
+          "ruoli": "Commercialista, Avvocato, Notaio, Banche, Assicuratore, Gestori",
+          "centro": "Altayr: un solo punto di riferimento, una squadra che guida tutte le decisioni",
+          "colonnaSinistra": "",
+          "colonnaDestra": "",
+          "schemaAltayr": "Analizza, raccomanda, misura e se ne assume la responsabilità",
+          "schemaTu": "Tu, la tua vita, la tua destinazione",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": false,
+          "eyebrow": "Che cosa ricevi, e che cosa resta tuo",
+          "titolo": "Un documento scritto, spiegato di persona o in videoconferenza.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Il patrimonio resta dove si trova",
+              "testo": "Rimane custodito presso gli intermediari che scegli, e le operazioni vengono eseguite attraverso di loro.",
+              "link": ""
+            },
+            {
+              "titolo": "I tuoi professionisti restano",
+              "testo": "Il commercialista, l’avvocato e il notaio di cui ti fidi restano, e lavoriamo con loro.",
+              "link": ""
+            },
+            {
+              "titolo": "Anche quando non serve cambiare",
+              "testo": "Anche quando la scelta migliore è lasciare le cose esattamente come sono, te lo diciamo.",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "chi-siamo",
+      "titolo": "Chi siamo",
+      "menu": true,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Chi siamo",
+          "titolo": "Società di Consulenza Finanziaria <em>indipendente</em>.",
+          "testo": "Altayr riunisce professionisti con percorsi complementari nell’analisi finanziaria, nella gestione dei rischi e nella pianificazione per famiglie e imprese. Una realtà priva di legami con banche o intermediari, che presidia ogni patrimonio con continuità, metodo condiviso e totale allineamento al mandato ricevuto.",
+          "meta": ""
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "L’origine del nome",
+          "titolo": "Una stella, una <em>direzione</em>.",
+          "testo": "<p>Quando serviva trovare una rotta, per secoli l’uomo ha alzato gli occhi al cielo, facendosi guidare dalle stelle. Altair è la stella più luminosa della costellazione dell’Aquila: la luce che prevale sul buio, la chiarezza che prevale sulla confusione.</p><p>In un mondo veloce, incerto e complesso, Altayr è il luogo dove ritrovare il senso del proprio patrimonio e tracciare una rotta nella consapevolezza della direzione. La tua.</p>",
+          "citazione": "Prima della scelta, la fiducia: condividere, comprendere, affidarsi con consapevolezza.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "sinistra",
+          "linkTesto": "",
+          "link": "",
+          "costellazione": true,
+          "costellazioneCentro": "logo",
+          "costellazioneNodi": "Vita, Complessità, Decisione, Direzione, Responsabilità, Continuità"
+        },
+        {
+          "tipo": "persone",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "I fondatori",
+          "titolo": "Due prospettive, una stessa responsabilità.",
+          "intro": "",
+          "items": [
+            {
+              "nome": "Luca Zanata",
+              "titoli": "CFP®",
+              "ruolo": "Socio fondatore e amministratore · Pianificazione Finanziaria e Patrimoniale",
+              "testo": "È dal 1995 che si occupa dei patrimoni delle persone, e dal 2023 ha scelto di farlo in maniera indipendente. È tra i primi professionisti in Italia ad avere ottenuto la certificazione CFP®. Ha ideato il P.C.P.© e la Human Money Vision. Nel 2026 è stato votato Consulente Finanziario Autonomo dell’Anno ai Citywire Italia Wealth Awards, riconoscimento assegnato attraverso il voto degli addetti al settore.",
+              "immagine": "immagini/luca-zanata.jpg",
+              "linkedin": "https://www.linkedin.com/in/luca-zanata/",
+              "credenziale": "https://eu.credential.net/4757fec6-bf78-4b98-9f75-0d89dea3df4a",
+              "credenzialeImmagine": "",
+              "credenzialeTesto": "CFP® · verifica"
+            },
+            {
+              "nome": "Marco Andolfo",
+              "titoli": "CFA®",
+              "ruolo": "Socio cofondatore e amministratore · Pianificazione Previdenziale, Private Markets, M&A e Corporate Finance",
+              "testo": "Porta in Altayr venticinque anni di esperienza tra wealth management, asset management e corporate finance. Il suo lavoro parte dall’analisi: verificare ipotesi, misurare rischi, cercare ciò che non torna. Crede che la finanza e l’educazione finanziaria possano cambiare la vita delle persone, restituendo un senso al loro tempo.",
+              "immagine": "immagini/marco-andolfo.jpg",
+              "linkedin": "https://www.linkedin.com/in/marco-andolfo-cfa%C2%AE-abb7bb151",
+              "credenziale": "https://www.credential.net/d1e5779b-573b-4182-8b6b-7ed0e5090edb",
+              "credenzialeImmagine": "https://api.accredible.com/v1/credentials/7z2vom3t/artifact/badge",
+              "credenzialeTesto": "CFA® charterholder dal 2006 · verifica"
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Il team",
+          "titolo": "Partner dedicato, <em>governance condivisa</em>.",
+          "intro": "Ogni famiglia ha un Partner di riferimento, il suo interlocutore privilegiato. Dietro, una squadra di analisti e specialisti che lavora sullo stesso quadro, con un metodo condiviso. Perché la continuità del servizio non dipenda mai da una sola persona.",
+          "stile": "riquadri",
+          "colonne": "4",
+          "items": [
+            {
+              "etichetta": "01",
+              "titolo": "Il Partner di riferimento",
+              "testo": "Un consulente finanziario indipendente dedicato, con ruolo di Partner. Conosce la storia del patrimonio, le priorità familiari e gli obiettivi d’impresa; coordina le analisi, presidia la direzione nel tempo e condivide con te ogni decisione.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "02",
+              "titolo": "Gli analisti",
+              "testo": "Preparano le analisi su cui il Partner ragiona con te e verificano nel tempo che ciò che è stato deciso stia funzionando.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "03",
+              "titolo": "Gli specialisti",
+              "testo": "Previdenza, protezione, impresa, passaggio generazionale: traducono le decisioni in soluzioni concrete, insieme ai professionisti di cui ti fidi.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "04",
+              "titolo": "Continuità e presidio operativo",
+              "testo": "Rendicontazione consolidata, archivio documentale condiviso e tracciabilità di ogni passaggio: l’intero patrimonio è mappato all’interno di un sistema strutturato che garantisce stabilità e continuità di gestione nel tempo.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Tutela e trasparenza",
+          "titolo": "Credenziali, albi e riconoscimenti.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Albo OCF, delibera n. 2966 del 23/04/2026",
+              "testo": "Iscrizione nella sezione Società di Consulenza Finanziaria.",
+              "link": ""
+            },
+            {
+              "titolo": "Certificazioni CFP® e CFA®",
+              "testo": "Standard internazionali rilasciati da FPSB Italia e CFA Institute.",
+              "link": ""
+            },
+            {
+              "titolo": "Citywire Italia Wealth Awards 2026",
+              "testo": "Consulente Finanziario Autonomo dell’Anno · Luca Zanata.",
+              "link": ""
+            },
+            {
+              "titolo": "Società Benefit",
+              "testo": "Statuto orientato alla creazione di valore sostenibile per persone, clienti e comunità.",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Riceviamo su appuntamento nelle sedi di Treviso e Milano, nella tua città o in videoconferenza riservata.",
+          "testo": "<p>Un dialogo conoscitivo con un Partner, senza costi, per valutare insieme le tue esigenze.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "crema",
+          "visibile": false,
+          "eyebrow": "",
+          "titolo": "Prima della scelta, la fiducia.",
+          "testo": "<p>Una buona relazione ha tre ingredienti. <em>Condividere</em>: la propria storia, i progetti, le preoccupazioni. <em>Comprendere</em>: senza giudizi, per arrivare a una consapevolezza reciproca. <em>Dare fiducia</em>: il bene più prezioso, e vale nei due sensi.</p><p>Nel nostro lavoro la fiducia ha un nome preciso: raccomandazione. Non un semplice consiglio, ma una responsabilità condivisa.</p><p>A volte, prima di cominciare, un cliente ci guarda e dice soltanto: <em>«Mi raccomando.»</em> Da quel momento, il nostro compito è esserne all’altezza.</p>",
+          "citazione": "",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "sinistra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "chiaro",
+          "visibile": false,
+          "eyebrow": "",
+          "titolo": "",
+          "intro": "",
+          "stile": "recensioni",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "Recensione Google",
+              "titolo": "",
+              "testo": "[Recensione Google vera, dopo il parere di compliance]",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "Recensione Google",
+              "titolo": "",
+              "testo": "[Recensione Google vera, dopo il parere di compliance]",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "Recensione Google",
+              "titolo": "",
+              "testo": "[Recensione Google vera, dopo il parere di compliance]",
+              "linkTesto": "",
+              "link": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "approfondimenti",
+      "titolo": "Idee e approfondimenti",
+      "menu": true,
+      "visibile": false,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Idee e approfondimenti di Altayr",
+          "titolo": "Capire, <em>prima di decidere</em>.",
+          "testo": "Uno spazio di pensiero indipendente per approfondire e interpretare il mondo finanziario.",
+          "meta": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "",
+          "intro": "",
+          "stile": "riquadri",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "",
+              "titolo": "La Lettera",
+              "testo": "Newsletter mensile, con riflessioni e punto di vista di Altayr.",
+              "linkTesto": "Iscriviti →",
+              "link": "#lettera"
+            },
+            {
+              "etichetta": "",
+              "titolo": "I Quaderni",
+              "testo": "Guide, analisi e approfondimenti tematici.",
+              "linkTesto": "Sfoglia i Quaderni →",
+              "link": "#quaderni"
+            },
+            {
+              "etichetta": "",
+              "titolo": "Le Rubriche",
+              "testo": "Osservazioni periodiche, commenti e letture degli eventi economico-finanziari.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "I Quaderni",
+          "titolo": "Sei guide per le scelte <em>più frequenti</em>.",
+          "intro": "Seleziona lo scenario più vicino alla tua situazione attuale per leggere il nostro approccio.",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "01 · Hai venduto l’azienda: a chi ti rivolgi per guardare tutto il patrimonio?",
+              "testo": "Gestire la liquidità post-cessione senza fretta e senza conflitti d’interesse · Leggi →",
+              "link": "#vendita-azienda"
+            },
+            {
+              "titolo": "02 · Hai ricevuto un’eredità o prepari il passaggio generazionale: da dove si comincia?",
+              "testo": "Dare ordine, continuità e regole condivise al patrimonio di famiglia · Leggi →",
+              "link": "#eredita"
+            },
+            {
+              "titolo": "03 · Vuoi proteggere chi ami e ciò che hai costruito: come metterlo al sicuro?",
+              "testo": "Separare il rischio d’impresa dal patrimonio familiare e tutelare gli affetti · Leggi →",
+              "link": "#protezione-famiglia"
+            },
+            {
+              "titolo": "04 · Second Opinion indipendente: le tue scelte attuali sono coerenti con i tuoi obiettivi?",
+              "testo": "Radiografia oggettiva dei costi reali e dei rischi dei portafogli esistenti · Leggi →",
+              "link": "#second-opinion"
+            },
+            {
+              "titolo": "05 · Vivere di rendita: come trasformare il patrimonio da riserva a risorsa per il presente?",
+              "testo": "Costruire flussi di cassa sostenibili senza intaccare la solidità del capitale · Leggi →",
+              "link": "#vivere-di-rendita"
+            },
+            {
+              "titolo": "06 · Più banche o un’azienda al centro di tutto: come dare una visione unitaria?",
+              "testo": "Superare la frammentazione multi-bancaria e la concentrazione del rischio · Leggi →",
+              "link": "#patrimoni-frammentati"
+            }
+          ],
+          "linkTesto": "",
+          "link": "",
+          "ancora": "quaderni"
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "crema",
+          "visibile": false,
+          "eyebrow": "Le Rubriche",
+          "titolo": "Riflessioni su patrimonio e tempo.",
+          "intro": "",
+          "stile": "articoli",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "IL FUTURO DELLA CONSULENZA · 6 MIN · [data]",
+              "titolo": "Se la tecnologia può fare il lavoro di cinque analisti, che cosa resta del consulente?",
+              "testo": "[Articolo da scrivere] I dati si elaborano in un istante, ma la gerarchia delle priorità di una famiglia e il coraggio di dire «aspetta» restano una responsabilità umana.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "PASSAGGIO GENERAZIONALE · 5 MIN · [data]",
+              "titolo": "Preparare il patrimonio alla famiglia, e la famiglia al patrimonio",
+              "testo": "[Articolo da scrivere] La maggior parte delle ricchezze si disperde non per colpa dei mercati, ma per l’assenza di dialogo e di regole chiare tra generazioni.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "IMPRENDITORI · 6 MIN · [data]",
+              "titolo": "Il giorno dopo la firma",
+              "testo": "[Articolo da scrivere] Quando per trent’anni l’azienda è stata l’unico investimento, trasformare la liquidità in serenità richiede un cambio di prospettiva.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "newsletter",
+          "sfondo": "scuro",
+          "visibile": true,
+          "titolo": "Ricevi <em>La Lettera</em><br>di Altayr.",
+          "testo": "Oltre l’informazione, una prospettiva indipendente.",
+          "bottone": "Iscriviti",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "vendita-azienda",
+      "titolo": "Hai venduto l’azienda",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Eventi di liquidità",
+          "titolo": "Hai venduto l’azienda: a chi ti rivolgi per guardare tutto il patrimonio?",
+          "testo": "Per anni il patrimonio ha avuto una forma e un indirizzo: l’azienda. Dopo la firma, quello che era impresa diventa liquidità, e le decisioni che prima passavano da lì arrivano tutte sul tuo tavolo, insieme a molte persone pronte a proporti qualcosa.",
+          "meta": "Approfondimento 01 / 06 · Eventi di liquidità · A cura dei Partner di Altayr"
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "I primi mesi servono a vedere l’insieme.",
+          "testo": "<p>Chi ha guidato un’azienda sa prendere decisioni. Qui cambia la materia: per la prima volta la domanda riguarda meno l’impresa e più la vita che quel patrimonio deve servire, per te e per chi verrà dopo.</p><p>Il tempo, dopo una vendita, è una risorsa: si può usare per mettere ordine prima di scegliere gli strumenti. Quanta liquidità serve davvero e quando. Quali impegni restano, quali imposte, quali garanzie legate all’operazione. Che cosa vuoi tenere vicino e che cosa può lavorare a lungo.</p><p>Ogni proposta che arriva in questa fase può essere tecnicamente corretta. La si valuta bene soltanto quando è chiaro a quale domanda deve rispondere.</p>",
+          "citazione": "Il tempo, dopo una vendita, è una risorsa.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "A chi ti puoi rivolgere",
+          "titolo": "Quattro strade, quattro ruoli.",
+          "intro": "",
+          "stile": "riquadri",
+          "colonne": "2",
+          "items": [
+            {
+              "etichetta": "",
+              "titolo": "Una banca privata",
+              "testo": "Custodia, gestione, accesso ai prodotti e ai servizi dell’istituto. La conosci, spesso ti ha assistito nell’operazione.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Un family office dedicato",
+              "testo": "Una struttura costruita per una sola famiglia, con un proprio gruppo di specialisti. Ha senso quando il patrimonio giustifica costi e organizzazione propri.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Commercialista e avvocato",
+              "testo": "Conoscono te e l’operazione, e restano preziosi per fiscalità, atti e strutture societarie.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "",
+              "titolo": "Una società di consulenza finanziaria, come Altayr",
+              "testo": "Lo stesso sguardo d’insieme di un family office, condiviso tra più famiglie: un solo punto di riferimento e una squadra che guidano tutte le decisioni sul patrimonio intero, fanno dialogare i professionisti che già hai e sono remunerati soltanto da te.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Cinque domande da fare, a chiunque",
+          "titolo": "Prima di affidare qualcosa.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Da chi viene remunerato chi mi consiglia?",
+              "testo": "",
+              "link": ""
+            },
+            {
+              "titolo": "Chi guarda l’insieme, compresi immobili, partecipazioni e impegni familiari?",
+              "testo": "",
+              "link": ""
+            },
+            {
+              "titolo": "Chi risponde delle raccomandazioni, e come me le spiega?",
+              "testo": "",
+              "link": ""
+            },
+            {
+              "titolo": "Chi si occupa di me se il mio Partner di riferimento è assente?",
+              "testo": "Il team. Ogni famiglia ha un Partner di riferimento e almeno una seconda persona che conosce il suo quadro. [Da completare con le procedure di continuità]",
+              "link": ""
+            },
+            {
+              "titolo": "Che cosa accade se decido di cambiare?",
+              "testo": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Momenti di passaggio",
+          "titolo": "Altre situazioni che seguiamo.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Eredità e passaggio generazionale",
+              "testo": "Continuità",
+              "link": "#eredita"
+            },
+            {
+              "titolo": "Protezione della famiglia",
+              "testo": "Tutela",
+              "link": "#protezione-famiglia"
+            },
+            {
+              "titolo": "Second Opinion indipendente",
+              "testo": "Diagnosi",
+              "link": "#second-opinion"
+            },
+            {
+              "titolo": "Vivere di rendita",
+              "testo": "Equilibrio",
+              "link": "#vivere-di-rendita"
+            },
+            {
+              "titolo": "Architettura del patrimonio",
+              "testo": "Visione unitaria",
+              "link": "#patrimoni-frammentati"
+            }
+          ],
+          "linkTesto": "Tutti gli approfondimenti →",
+          "link": "#approfondimenti"
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Stai preparando una cessione o hai appena concluso l’operazione?",
+          "testo": "<p>Prima di scegliere gli strumenti, mettiamo ordine nell’insieme. Senza fretta, e senza spostare nulla.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "scuro",
+          "visibile": false,
+          "eyebrow": "Un caso",
+          "titolo": "[Un caso vero e anonimo]",
+          "testo": "<p>[Soltanto con il via libera del cliente]</p>",
+          "citazione": "",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "eredita",
+      "titolo": "Eredità e passaggio generazionale",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Eredità e passaggio generazionale",
+          "titolo": "Un patrimonio costruito da altri, da far diventare <em>tuo</em>.",
+          "testo": "Ricevere un’eredità importante o preparare il passaggio della propria ricchezza a chi verrà dopo sono due facce della stessa responsabilità: dare continuità ai valori e agli equilibri della famiglia senza creare fratture.",
+          "meta": "Approfondimento 02 / 06 · Continuità familiare · A cura dei Partner di Altayr"
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Oltre la tecnica successoria c’è la storia delle persone.",
+          "testo": "<p>Quando si eredita un patrimonio costruito da un genitore o da un familiare, spesso si ereditano anche scelte d’investimento, immobili, quote societarie e relazioni bancarie pensate per un’altra epoca e per un’altra persona.</p><p>Il primo passo non è liquidare tutto né lasciare tutto fermo per timore di sbagliare: è mappare con precisione ogni componente, comprenderne i rischi reali e riallineare il patrimonio alla tua vita, ai tuoi obiettivi e alla tua sensibilità.</p><p>Allo stesso modo, quando sei tu a voler pianificare il trasferimento alle generazioni future, lavoriamo insieme al tuo notaio e al tuo commercialista affinché le regole giuridiche rispecchino davvero ciò che desideri per chi verrà dopo.</p>",
+          "citazione": "Il primo passo non è liquidare tutto, né lasciare tutto fermo.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "I tre snodi chiave",
+          "titolo": "Da dove si comincia.",
+          "intro": "",
+          "stile": "riquadri",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "01",
+              "titolo": "Inventario e chiarezza",
+              "testo": "Ricostruiamo il quadro completo di conti, polizze, immobili e partecipazioni, distinguendo ciò che è strategico da ciò che è inefficiente.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "02",
+              "titolo": "Equità e governance familiare",
+              "testo": "Aiutiamo a definire criteri chiari per coinvolgere i figli o gli eredi, evitando squilibri futuri tra chi lavora in azienda e chi ha scelto altre strade.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "03",
+              "titolo": "Strumenti di tutela",
+              "testo": "Valutiamo insieme ai tuoi legali e fiscalisti l’opportunità di holding, patti di famiglia, trust o fiduciarie per proteggere la continuità.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Momenti di passaggio",
+          "titolo": "Altre situazioni che seguiamo.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Hai venduto l’azienda",
+              "testo": "Eventi di liquidità",
+              "link": "#vendita-azienda"
+            },
+            {
+              "titolo": "Protezione della famiglia",
+              "testo": "Tutela",
+              "link": "#protezione-famiglia"
+            },
+            {
+              "titolo": "Second Opinion indipendente",
+              "testo": "Diagnosi",
+              "link": "#second-opinion"
+            },
+            {
+              "titolo": "Vivere di rendita",
+              "testo": "Equilibrio",
+              "link": "#vivere-di-rendita"
+            },
+            {
+              "titolo": "Architettura del patrimonio",
+              "testo": "Visione unitaria",
+              "link": "#patrimoni-frammentati"
+            }
+          ],
+          "linkTesto": "Tutti gli approfondimenti →",
+          "link": "#approfondimenti"
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Parliamone in totale riservatezza.",
+          "testo": "<p>Partiamo dall’inventario di ciò che hai ricevuto, con i tempi della tua famiglia.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "protezione-famiglia",
+      "titolo": "Protezione della famiglia",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Protezione della famiglia",
+          "titolo": "Mettere al sicuro ciò che conta <em>prima</em> che accada l’imprevisto.",
+          "testo": "Chi fa impresa o esercita una professione di responsabilità sa che il rischio è parte del lavoro. Ma il futuro della propria famiglia non deve mai dipendere dall’andamento di un singolo settore o da un evento imprevisto.",
+          "meta": "Approfondimento 03 / 06 · Tutela patrimoniale · A cura dei Partner di Altayr"
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "La protezione vera non si improvvisa nel momento del bisogno.",
+          "testo": "<p>Spesso la tutela patrimoniale viene affrontata vendendo polizze standardizzate o sovrapponendo coperture costose che lasciano comunque scoperti i rischi più gravi — come la non autosufficienza, la perdita prematura di chi produce il reddito principale o le aggressioni al patrimonio personale legate all’attività d’impresa.</p><p>Il nostro approccio parte da una mappatura oggettiva delle vulnerabilità della famiglia: verifichiamo cosa è già coperto, eliminiamo le duplicazioni inutili e progettiamo — insieme ai tuoi legali — un perimetro di sicurezza solido.</p>",
+          "citazione": "Prima si verifica ciò che è già coperto. Poi si progetta il resto.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Le aree di difesa",
+          "titolo": "Tre livelli di sicurezza.",
+          "intro": "",
+          "stile": "riquadri",
+          "colonne": "3",
+          "items": [
+            {
+              "etichetta": "01",
+              "titolo": "Separazione tra impresa e famiglia",
+              "testo": "Costruire una riserva finanziaria personale e familiare distinta dalle sorti dell’azienda [strumenti da valutare con i tuoi legali].",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "02",
+              "titolo": "Tutela del tenore di vita",
+              "testo": "Garantire che, in caso di eventi gravi o invalidità, la famiglia possa mantenere le proprie scelte di vita e di studio senza dover svendere asset.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "03",
+              "titolo": "Analisi delle polizze esistenti",
+              "testo": "Verifica indipendente dei contratti assicurativi e previdenziali già sottoscritti, spesso gravati da caricamenti elevati e coperture parziali.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Momenti di passaggio",
+          "titolo": "Altre situazioni che seguiamo.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Hai venduto l’azienda",
+              "testo": "Eventi di liquidità",
+              "link": "#vendita-azienda"
+            },
+            {
+              "titolo": "Eredità e passaggio generazionale",
+              "testo": "Continuità",
+              "link": "#eredita"
+            },
+            {
+              "titolo": "Second Opinion indipendente",
+              "testo": "Diagnosi",
+              "link": "#second-opinion"
+            },
+            {
+              "titolo": "Vivere di rendita",
+              "testo": "Equilibrio",
+              "link": "#vivere-di-rendita"
+            },
+            {
+              "titolo": "Architettura del patrimonio",
+              "testo": "Visione unitaria",
+              "link": "#patrimoni-frammentati"
+            }
+          ],
+          "linkTesto": "Tutti gli approfondimenti →",
+          "link": "#approfondimenti"
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Vuoi verificare quanto è protetta la tua famiglia?",
+          "testo": "<p>Prima di aggiungere coperture, verifichiamo quelle che hai già.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "second-opinion",
+      "titolo": "Second Opinion indipendente",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Second Opinion indipendente",
+          "titolo": "Le tue scelte attuali sono davvero coerenti con i tuoi <em>obiettivi</em>?",
+          "testo": "Non serve spostare un euro né cambiare banca per sapere con precisione quanto ti costa davvero il tuo portafoglio, quali rischi stai correndo e se la strategia attuale sta lavorando per te.",
+          "meta": "Approfondimento 04 / 06 · Diagnosi indipendente · A cura dei Partner di Altayr"
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Un secondo sguardo, senza prodotti da proporti.",
+          "testo": "<p>Negli anni, quasi ogni patrimonio accumula stratificazioni: fondi consigliati in momenti diversi, polizze finanziarie, certificati, liquidità in eccesso o sovrapposizioni tra banche diverse che fanno esattamente le stesse cose.</p><p>Con la nostra <strong>Second Opinion</strong> analizziamo ogni singolo strumento con metodo: calcoliamo l’incidenza reale delle commissioni ([dato da verificare: spesso tra l’1,5% e il 3% annuo] senza che risulti in modo evidente), misuriamo il rischio effettivo in scenari di stress e confrontiamo i risultati con il mercato.</p><p>Alla fine ricevi un documento scritto e spiegato di persona: poi sei libero di decidere se continuare con noi o utilizzare l’analisi in piena autonomia.</p>",
+          "citazione": "Prima di cambiare qualcosa, serve sapere che cosa c’è davvero.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "schede",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Cosa analizziamo",
+          "titolo": "Quattro domande, risposte misurabili.",
+          "intro": "",
+          "stile": "riquadri",
+          "colonne": "2",
+          "items": [
+            {
+              "etichetta": "01 · COSTI REALI",
+              "titolo": "Quanto ti costa davvero gestire il patrimonio?",
+              "testo": "Mettiamo in luce commissioni di gestione, costi impliciti nei fondi e nei prodotti assicurativi, e oneri di negoziazione.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "02 · RISCHIO EFFETTIVO",
+              "titolo": "Cosa succede se i mercati attraversano una crisi?",
+              "testo": "Verifichiamo la reale esposizione azionaria, valutaria, settoriale e di credito dell’intero patrimonio aggregato.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "03 · EFFICIENZA",
+              "titolo": "I tuoi investimenti hanno reso quanto il mercato?",
+              "testo": "Confrontiamo ogni posizione con benchmark oggettivi al netto dei costi, individuando le zavorre strutturali.",
+              "linkTesto": "",
+              "link": ""
+            },
+            {
+              "etichetta": "04 · COERENZA",
+              "titolo": "Il portafoglio risponde alla tua vita di oggi?",
+              "testo": "Verifichiamo che orizzonte temporale, liquidità e flussi siano allineati ai tuoi progetti familiari e imprenditoriali.",
+              "linkTesto": "",
+              "link": ""
+            }
+          ],
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "citazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "titolo": "Il costo che non compare <em>in nessun estratto conto</em>.",
+          "testo": "Un rischio maggiore del necessario. Liquidità ferma sul conto. Portafogli che non evolvono mentre il tempo scorre e la vita cambia. Il peso di queste scelte non si esaurisce in un numero: si misura nel tempo che non torna. In un progetto che avrebbe potuto iniziare prima. Nella libertà di scegliere, oggi, come vivere.",
+          "sotto": "Il patrimonio non serve soltanto a costruire ricchezza. Serve a restituirti libertà sul tuo tempo.",
+          "immagine": "immagini/tempo-anelli.jpg"
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "Momenti di passaggio",
+          "titolo": "Altre situazioni che seguiamo.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Hai venduto l’azienda",
+              "testo": "Eventi di liquidità",
+              "link": "#vendita-azienda"
+            },
+            {
+              "titolo": "Eredità e passaggio generazionale",
+              "testo": "Continuità",
+              "link": "#eredita"
+            },
+            {
+              "titolo": "Protezione della famiglia",
+              "testo": "Tutela",
+              "link": "#protezione-famiglia"
+            },
+            {
+              "titolo": "Vivere di rendita",
+              "testo": "Equilibrio",
+              "link": "#vivere-di-rendita"
+            },
+            {
+              "titolo": "Architettura del patrimonio",
+              "testo": "Visione unitaria",
+              "link": "#patrimoni-frammentati"
+            }
+          ],
+          "linkTesto": "Tutti gli approfondimenti →",
+          "link": "#approfondimenti"
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Richiedi una Second Opinion sul tuo portafoglio.",
+          "testo": "<p>Un’analisi scritta e spiegata di persona. Poi decidi tu, in piena autonomia.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "vivere-di-rendita",
+      "titolo": "Vivere di rendita",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Vivere di rendita",
+          "titolo": "Il patrimonio passa da riserva per il futuro a <em>risorsa</em> per il presente.",
+          "testo": "Quando il lavoro lascia spazio a nuove priorità — dopo una cessione aziendale o al termine di una carriera dirigenziale — serve un nuovo equilibrio: trasformare il capitale in serenità quotidiana senza intaccarne la solidità nel tempo.",
+          "meta": "Approfondimento 05 / 06 · Equilibrio finanziario · A cura dei Partner di Altayr"
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Accumulare ricchezza e distribuirla richiedono regole opposte.",
+          "testo": "<p>Durante la fase lavorativa il patrimonio cresce grazie ai flussi dell’attività e può assorbire con facilità la volatilità dei mercati. Quando invece il patrimonio diventa la fonte principale del tuo tenore di vita, un errore nella gestione dei prelievi o una crisi nei primi anni può compromettere l’intero piano.</p><p>Costruiamo un’architettura di decumulo sostenibile: separiamo la liquidità necessaria per i prossimi anni dalle riserve investite a medio-lungo termine, ottimizzando il carico fiscale e proteggendo il potere d’acquisto dall’inflazione.</p>",
+          "citazione": "Prima la liquidità per i prossimi anni. Poi il resto, investito con calma.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Momenti di passaggio",
+          "titolo": "Altre situazioni che seguiamo.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Hai venduto l’azienda",
+              "testo": "Eventi di liquidità",
+              "link": "#vendita-azienda"
+            },
+            {
+              "titolo": "Eredità e passaggio generazionale",
+              "testo": "Continuità",
+              "link": "#eredita"
+            },
+            {
+              "titolo": "Protezione della famiglia",
+              "testo": "Tutela",
+              "link": "#protezione-famiglia"
+            },
+            {
+              "titolo": "Second Opinion indipendente",
+              "testo": "Diagnosi",
+              "link": "#second-opinion"
+            },
+            {
+              "titolo": "Architettura del patrimonio",
+              "testo": "Visione unitaria",
+              "link": "#patrimoni-frammentati"
+            }
+          ],
+          "linkTesto": "Tutti gli approfondimenti →",
+          "link": "#approfondimenti"
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Progettiamo insieme il tuo nuovo equilibrio.",
+          "testo": "<p>Un piano di prelievi sostenibile, costruito sui tuoi progetti e non su un profilo standard.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "patrimoni-frammentati",
+      "titolo": "Architettura del patrimonio",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "intestazione",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Architettura del patrimonio",
+          "titolo": "Dalla dispersione tra più banche a una <em>visione unitaria</em>.",
+          "testo": "Avere tre o quattro banche diverse non significa essere diversificati — spesso significa avere tre volte gli stessi rischi, costi duplicati e nessuno che guardi l’insieme.",
+          "meta": "Approfondimento 06 / 06 · Visione unitaria · A cura dei Partner di Altayr"
+        },
+        {
+          "tipo": "testo",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Un solo punto di osservazione, senza chiudere i tuoi rapporti bancari.",
+          "testo": "<p>Molti imprenditori e famiglie hanno aperto nel tempo conti presso più istituti per prudenza o per relazioni personali. Il risultato è che ogni banca vede solo una fetta del patrimonio e propone soluzioni che si sovrappongono.</p><p>Altayr consolida tutte le posizioni in un unico quadro chiaro — anche attraverso la piattaforma <strong>Getium Digital Family Office</strong> — definendo una politica d’investimento unitaria (IPS) e affiancandoti nel dialogo con ciascun istituto per cercare condizioni migliori e piena coerenza.</p>",
+          "citazione": "Tre banche non sono tre diversificazioni.",
+          "chiusura": "",
+          "immagine": "",
+          "lato": "destra",
+          "linkTesto": "",
+          "link": ""
+        },
+        {
+          "tipo": "elenco",
+          "sfondo": "crema",
+          "visibile": true,
+          "eyebrow": "Momenti di passaggio",
+          "titolo": "Altre situazioni che seguiamo.",
+          "intro": "",
+          "apribile": false,
+          "items": [
+            {
+              "titolo": "Hai venduto l’azienda",
+              "testo": "Eventi di liquidità",
+              "link": "#vendita-azienda"
+            },
+            {
+              "titolo": "Eredità e passaggio generazionale",
+              "testo": "Continuità",
+              "link": "#eredita"
+            },
+            {
+              "titolo": "Protezione della famiglia",
+              "testo": "Tutela",
+              "link": "#protezione-famiglia"
+            },
+            {
+              "titolo": "Second Opinion indipendente",
+              "testo": "Diagnosi",
+              "link": "#second-opinion"
+            },
+            {
+              "titolo": "Vivere di rendita",
+              "testo": "Equilibrio",
+              "link": "#vivere-di-rendita"
+            }
+          ],
+          "linkTesto": "Tutti gli approfondimenti →",
+          "link": "#approfondimenti"
+        },
+        {
+          "tipo": "cta",
+          "sfondo": "chiaro",
+          "visibile": true,
+          "eyebrow": "",
+          "titolo": "Rimettere ordine senza spostare i tuoi conti.",
+          "testo": "<p>Un solo quadro dell’insieme, senza chiudere i tuoi rapporti bancari.</p>",
+          "riquadroTitolo": "",
+          "riquadroTesto": "",
+          "bottone": "Richiedi un incontro riservato",
+          "link": "#incontriamoci",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "incontriamoci",
+      "titolo": "Richiedi un incontro riservato",
+      "menu": false,
+      "sezioni": [
+        {
+          "tipo": "modulo",
+          "sfondo": "scuro",
+          "visibile": true,
+          "eyebrow": "Contatto riservato",
+          "titolo": "Cominciamo dalla <em>tua</em> visione.",
+          "testo": "<p>Ci sediamo allo stesso tavolo. Tu ci racconti dove sei e che cosa hai costruito. Noi ascoltiamo, facciamo domande e ti diciamo ciò che vediamo, anche se la risposta fosse che non hai bisogno di noi. Poi decidiamo entrambi se esistono le condizioni per continuare.</p><p>Perché scegliere chi entra nella propria vita patrimoniale è una decisione importante, e crediamo debba esserlo da entrambe le parti.</p>",
+          "immagine": "immagini/sede-treviso.jpg",
+          "indirizzi": "Piazza Sant’Andrea 5D, Treviso · Via Pastrengo 14, Milano · Nella tua città · Videoconferenza riservata.<br>Numero Verde 800 771 638 · Telefono 02 211 198 08 · info@altayr.it",
+          "moduloTitolo": "Richiedi un incontro riservato",
+          "moduloTesto": "Entro 24 ore ti contatta un Partner di Altayr. Un primo incontro senza costi per ascoltare la tua situazione attuale, chiarire le priorità e valutare insieme i prossimi passi.",
+          "campi": "Nome, Cognome, Email, Telefono",
+          "modalita": "Telefonata riservata, Messaggio WhatsApp per concordare l’orario, Email riservata",
+          "quando": "Mattina, Pausa pranzo, Pomeriggio, Sera",
+          "ambito": "Pianificazione complessiva del patrimonio, Second Opinion sui portafogli e sui costi attuali, Cessione d’azienda o eventi di liquidità, Passaggio generazionale e tutela della famiglia, Pianificazione della rendita e ritiro dall’attività, Coordinamento tra più banche e consolidamento, Strutturazione di un family office o investimenti privati, Altro / Preferisco parlarne a voce",
+          "provenienza": "Me ne ha parlato una persona, Ricerca su Google, Un’intelligenza artificiale, Social / LinkedIn, Citywire o stampa, Un evento Altayr, Altro",
+          "bottone": "Richiedi un incontro riservato",
+          "nota": "<a href=\"https://contatti.altayr.it/legal/altayr/privacy\" target=\"_blank\" rel=\"noopener\">Consenso e informativa privacy</a>",
+          "grazie": "Grazie. La tua richiesta è stata registrata: il team di Altayr la sta assegnando al Partner più indicato, che ti contatterà personalmente entro 24 ore. (Bozza: il modulo non invia ancora nulla.)",
+          "volti": "",
+          "voltiTesto": ""
+        }
+      ]
+    },
+    {
+      "id": "i-tuoi-numeri",
+      "titolo": "Pagina di campagna",
+      "menu": false,
+      "campagna": true,
+      "sezioni": [
+        {
+          "tipo": "campagna",
+          "sfondo": "scuro",
+          "visibile": true,
+          "titolo": "Puoi fidarti del tuo consulente da trent’anni e scoprire oggi qualcosa che nessuno ti aveva <em>mai detto</em>.",
+          "testo": "Ora puoi scoprire anche tu:",
+          "punti": "quanto ti costa davvero, quanto rischio stai correndo, quanto ha reso rispetto al mercato",
+          "video": "[Video della campagna]",
+          "moduloTitolo": "Funziona così",
+          "moduloTesto": "Lascia qui sotto il tuo nome, il tuo numero e quando preferisci essere richiamato. Ti contatta un nostro Partner, vi accordate, e ricevi i tuoi numeri per iscritto. A quel punto saprai cosa fare del tuo patrimonio.",
+          "campi": "Nome, Numero",
+          "quando": "Mattina, Pausa pranzo, Pomeriggio, Sera",
+          "bottone": "Voglio i miei numeri",
+          "nota": "[Privacy]",
+          "grazie": "Grazie. Bozza: il modulo non invia ancora nulla."
+        }
+      ]
+    }
+  ]
+}
