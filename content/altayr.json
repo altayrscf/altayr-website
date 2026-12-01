@@ -25,15 +25,15 @@
     "linkLegali": [
       {
         "testo": "Informativa precontrattuale",
-        "link": "https://altayr.it/wp-content/uploads/2026/06/INFORMATIVA-PRECONTRATTUALE.pdf"
+        "link": "/documents/INFORMATIVA-PRECONTRATTUALE.pdf"
       },
       {
         "testo": "Rischi di sostenibilità",
-        "link": "https://altayr.it/wp-content/uploads/2026/06/INFORMATIVA-SUI-RISCHI-DI-SOSTENIBILITA.pdf"
+        "link": "/documents/INFORMATIVA-SUI-RISCHI-DI-SOSTENIBILITA.pdf"
       },
       {
         "testo": "ACF",
-        "link": "https://altayr.it/wp-content/uploads/2026/06/ACF.pdf"
+        "link": "/documents/ACF.pdf"
       },
       {
         "testo": "Privacy",
@@ -100,7 +100,6 @@
           "piedeSinistra": "Albo OCF<br><span>Delibera n. 2966 del 23/04/2026</span> | Società Benefit<br>{loghi} | Certificazioni<br><span><a href=\"https://eu.credential.net/4757fec6-bf78-4b98-9f75-0d89dea3df4a\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Credenziale ufficiale CFP®, verificabile\">Luca Zanata, CFP®</a> · <a href=\"https://www.credential.net/d1e5779b-573b-4182-8b6b-7ed0e5090edb\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Credenziale ufficiale CFA Institute, verificabile\">Marco Andolfo, CFA</a></span> | Riconoscimenti<br>{badge} | Persone. Valore. Tempo.",
           "piedeDestra": "Treviso · Milano<br>Nella tua città · Videoconferenza",
           "immagine": "immagini/hero-stella.jpg",
-          "didascalia": "Fig. 1 — Altair (α Aquilae): una stella, una direzione",
           "loghi": [
             {
               "nome": "Fondazione Tutti Contiamo",
