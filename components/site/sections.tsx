@@ -227,7 +227,7 @@ function Card({ item }: { item: ContentItem }) {
       <Copy as="span" className="lab" value={item.etichetta} />
       <Copy as="h3" value={item.titolo} />
       <Copy as="p" value={item.testo} />
-      <Action label={item.linkTesto} href={item.link} />
+      {/* <Action label={item.linkTesto} href={item.link} /> */}
     </article>
   );
 }
