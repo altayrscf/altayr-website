@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, IBM_Plex_Mono, Inter, Newsreader } from "next/font/google";
 import { site, siteUrl } from "@/lib/content";
+import { CaptureContactAttribution } from "@/components/site/contact-submission";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -34,7 +35,7 @@ export const viewport: Viewport = { themeColor: "#15120e" };
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="it" className={`${inter.variable} ${newsreader.variable} ${mono.variable} ${cormorant.variable}`}>
-      <body className={`tema-${site.tema}`}>{children}</body>
+      <body className={`tema-${site.tema}`}><CaptureContactAttribution />{children}</body>
     </html>
   );
 }
