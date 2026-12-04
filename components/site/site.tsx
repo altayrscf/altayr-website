@@ -16,11 +16,11 @@ const legacyRoutes = Object.fromEntries([
   ...Object.entries(aliases).map(([from, to]) => [from, pagePath(to)]),
 ]);
 
-function Header({ page }: { page: SitePage }) {
+function Header({ page, homeHref }: { page: SitePage; homeHref: string }) {
   return (
     <header className="top">
       <div className="wrap header">
-        <SiteLink href="/" aria-label={site.nome + ', inizio'}>
+        <SiteLink href={homeHref} aria-label={site.nome + ', inizio'}>
           <Asset
             src={site.logo}
             className="official-logo"
@@ -51,7 +51,13 @@ function Header({ page }: { page: SitePage }) {
   );
 }
 
-function Footer({ campaign }: { campaign?: boolean }) {
+function Footer({
+  campaign,
+  homeHref,
+}: {
+  campaign?: boolean;
+  homeHref: string;
+}) {
   if (campaign) {
     return (
       <footer>
@@ -67,7 +73,7 @@ function Footer({ campaign }: { campaign?: boolean }) {
     <footer>
       <div className="wrap">
         <div className="footer-top">
-          <SiteLink href="/">
+          <SiteLink href={homeHref}>
             <Asset
               src={site.logo}
               alt={site.nome}
@@ -85,7 +91,7 @@ function Footer({ campaign }: { campaign?: boolean }) {
               <strong>Contatti</strong>
               <Copy as="span" value={site.contatti} />
             </div>
-            <div className="footlinks">
+            {/* <div className="footlinks">
               {site.linkPiede
                 .filter(({ visibile }) => visibile !== false)
                 .map(({ testo, link }) => (
@@ -93,7 +99,7 @@ function Footer({ campaign }: { campaign?: boolean }) {
                     {testo}
                   </SiteLink>
                 ))}
-            </div>
+            </div> */}
           </div>
         </div>
         <Copy as="p" className="frase" value={site.fraseFinale} />
@@ -118,6 +124,9 @@ function Footer({ campaign }: { campaign?: boolean }) {
 }
 
 export function Site({ page }: { page: SitePage }) {
+  // Use native anchor scrolling on the homepage, including repeat clicks on #top.
+  const homeHref = page.id === home.id ? '#top' : '/#top';
+
   return (
     <>
       {page.id === home.id && (
@@ -145,7 +154,7 @@ export function Site({ page }: { page: SitePage }) {
       <a className="skip" href="#contenuto">
         Vai al contenuto
       </a>
-      <Header page={page} />
+      <Header page={page} homeHref={homeHref} />
       <main id="contenuto">
         {page.sezioni.map(
           (section, index) =>
@@ -159,7 +168,7 @@ export function Site({ page }: { page: SitePage }) {
             ),
         )}
       </main>
-      <Footer campaign={page.campagna} />
+      <Footer campaign={page.campagna} homeHref={homeHref} />
     </>
   );
 }
