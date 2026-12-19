@@ -1,7 +1,14 @@
+import { readPreferences } from "./cookie-consent";
+
 const attributionKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"];
 let captured: Record<string, string> = {};
 
 export function readContactAttribution() {
+  if (!readPreferences(document.cookie)?.advertising) {
+    captured = {};
+    return captured;
+  }
+
   const page = new URL(window.location.href);
   const referrer = document.referrer ? new URL(document.referrer) : null;
   const parse = (url: URL) => {

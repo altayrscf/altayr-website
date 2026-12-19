@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import {
   aliases,
   home,
@@ -7,6 +8,8 @@ import {
   type SitePage,
 } from '@/lib/content';
 import { organizationData } from '@/lib/seo';
+import { cookiePolicyPath } from '@/lib/cookie-consent';
+import { CookieSettingsButton } from './cookie-preferences';
 import { LegacyHashRedirect, MainNavigation } from './interactions';
 import { Asset, Copy, SiteLink } from './primitives';
 import { SiteSection } from './sections';
@@ -64,6 +67,10 @@ function Footer({
         <div className="wrap">
           <div className="footer-bottom campaign-footer">
             <Copy as="span" value={site.notaLegale} />
+            <div className="legal-links">
+              <SiteLink href={cookiePolicyPath}>Cookie policy</SiteLink>
+              <CookieSettingsButton />
+            </div>
           </div>
         </div>
       </footer>
@@ -106,7 +113,9 @@ function Footer({
         <div className="footer-bottom">
           <Copy as="span" value={site.notaLegale} />
           <div className="legal-links">
-            {site.linkLegali.map(({ testo, link }) => (
+            {site.linkLegali.map(({ testo, link }) => link === cookiePolicyPath ? (
+              <SiteLink key={link} href={link}>{testo}</SiteLink>
+            ) : (
               <a
                 key={link}
                 href={link}
@@ -116,6 +125,7 @@ function Footer({
                 {testo}
               </a>
             ))}
+            <CookieSettingsButton />
           </div>
         </div>
       </div>
@@ -123,7 +133,7 @@ function Footer({
   );
 }
 
-export function Site({ page }: { page: SitePage }) {
+export function Site({ page, children }: { page: SitePage; children?: ReactNode }) {
   // Use native anchor scrolling on the homepage, including repeat clicks on #top.
   const homeHref = page.id === home.id ? '#top' : '/#top';
 
@@ -156,7 +166,7 @@ export function Site({ page }: { page: SitePage }) {
       </a>
       <Header page={page} homeHref={homeHref} />
       <main id="contenuto">
-        {page.sezioni.map(
+        {children ?? page.sezioni.map(
           (section, index) =>
             section.visibile && (
               <SiteSection
