@@ -34,3 +34,14 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Cookie preferences
+
+The site serves its own policy at `/cookie-policy`. The footer opens the
+preferences panel on every public page.
+
+To enable the optional integrations, configure
+`NEXT_PUBLIC_GA4_MEASUREMENT_ID` and/or `NEXT_PUBLIC_META_PIXEL_ID` in the
+deployment environment and rebuild. The vendor scripts are loaded only after
+consent to their category. The contact form still works without advertising
+consent, and sends campaign parameters only when that consent is active.

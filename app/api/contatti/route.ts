@@ -1,4 +1,5 @@
 import { emailMarketingConsent } from "../../../lib/contact-consent";
+import { readPreferences } from "../../../lib/cookie-consent";
 
 const privacyVersion = "altayr-website-contact-v1";
 
@@ -47,7 +48,9 @@ export async function POST(request: Request) {
         phone: submission.phone,
         pageUrl: submission.pageUrl,
         answers: submission.answers,
-        attribution: submission.attribution,
+        attribution: readPreferences(request.headers.get("cookie") || "")?.advertising
+          ? submission.attribution
+          : {},
         privacyVersion,
         privacyAcknowledged: true,
         marketingConsent: typeof submission.marketingConsent === "boolean"

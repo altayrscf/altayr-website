@@ -1,14 +1,7 @@
 "use client";
 
-import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useRef, useState, type FormEvent, type ReactNode } from "react";
 import { readContactAttribution } from "@/lib/contact-attribution";
-
-export function CaptureContactAttribution() {
-  const pathname = usePathname();
-  useEffect(() => { readContactAttribution(); }, [pathname]);
-  return null;
-}
 
 const weekdays = [
   ["Lun", "Lunedì"],
