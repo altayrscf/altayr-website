@@ -113,7 +113,7 @@ function Footer({
         <div className="footer-bottom">
           <Copy as="span" value={site.notaLegale} />
           <div className="legal-links">
-            {site.linkLegali.map(({ testo, link }) => link === cookiePolicyPath ? (
+            {site.linkLegali.map(({ testo, link }) => link === cookiePolicyPath || link === '/privacy' ? (
               <SiteLink key={link} href={link}>{testo}</SiteLink>
             ) : (
               <a

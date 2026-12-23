@@ -37,7 +37,7 @@
       },
       {
         "testo": "Privacy",
-        "link": "https://contatti.altayr.it/legal/altayr/privacy"
+        "link": "/privacy"
       },
       {
         "testo": "Cookie policy",
@@ -316,7 +316,7 @@
           "ambito": "Pianificazione complessiva del patrimonio, Second Opinion sui portafogli e sui costi attuali, Cessione d’azienda o eventi di liquidità, Passaggio generazionale e tutela della famiglia, Pianificazione della rendita e ritiro dall’attività, Coordinamento tra più banche e consolidamento, Strutturazione di un family office o investimenti privati, Altro / Preferisco parlarne a voce",
           "provenienza": "Me ne ha parlato una persona, Ricerca su Google, Un’intelligenza artificiale, Social / LinkedIn, Citywire o stampa, Un evento Altayr, Altro",
           "bottone": "Richiedi un incontro riservato",
-          "nota": "<a href=\"https://contatti.altayr.it/legal/altayr/privacy\" target=\"_blank\" rel=\"noopener\">Informativa privacy</a>",
+          "nota": "<a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Informativa privacy</a>",
           "grazie": "Grazie. La tua richiesta è stata registrata: il team di Altayr la sta assegnando al Partner più indicato, che ti contatterà personalmente entro 24 ore. (Bozza: il modulo non invia ancora nulla.)",
           "volti": "",
           "voltiTesto": ""
@@ -2222,7 +2222,7 @@
           "ambito": "Pianificazione complessiva del patrimonio, Second Opinion sui portafogli e sui costi attuali, Cessione d’azienda o eventi di liquidità, Passaggio generazionale e tutela della famiglia, Pianificazione della rendita e ritiro dall’attività, Coordinamento tra più banche e consolidamento, Strutturazione di un family office o investimenti privati, Altro / Preferisco parlarne a voce",
           "provenienza": "Me ne ha parlato una persona, Ricerca su Google, Un’intelligenza artificiale, Social / LinkedIn, Citywire o stampa, Un evento Altayr, Altro",
           "bottone": "Richiedi un incontro riservato",
-          "nota": "<a href=\"https://contatti.altayr.it/legal/altayr/privacy\" target=\"_blank\" rel=\"noopener\">Informativa privacy</a>",
+          "nota": "<a href=\"/privacy\" target=\"_blank\" rel=\"noopener\">Informativa privacy</a>",
           "grazie": "Grazie. La tua richiesta è stata registrata: il team di Altayr la sta assegnando al Partner più indicato, che ti contatterà personalmente entro 24 ore. (Bozza: il modulo non invia ancora nulla.)",
           "volti": "",
           "voltiTesto": ""

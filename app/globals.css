@@ -388,7 +388,7 @@ form fieldset{border:0;padding:0;margin:0;min-width:0}
   font:400 clamp(27px,4vw,36px)/1.15 var(--serif);
   margin:0 35px 10px 0;
 }
-.cookie-banner a,.cookie-dialog a,.cookie-policy a{text-decoration:underline;text-underline-offset:3px}
+.cookie-banner a,.cookie-dialog a,:is(.cookie-policy,.privacy-policy) a{text-decoration:underline;text-underline-offset:3px}
 .cookie-close{
   position:absolute;
   inset:8px 8px auto auto;
@@ -422,7 +422,7 @@ form fieldset{border:0;padding:0;margin:0;min-width:0}
   padding:12px 0;
   border-bottom:1px solid var(--line-l);
 }
-.cookie-category small,.cookie-policy td small{display:block;color:var(--muted-d)}
+.cookie-category small{display:block;color:var(--muted-d)}
 .cookie-category input{width:20px;height:20px;flex:none;accent-color:var(--gold-d)}
 .cookie-category input:focus-visible{outline:2px solid var(--gold-d);outline-offset:3px}
 .cookie-settings-link:not(.cookie-policy-settings){
@@ -443,17 +443,19 @@ form fieldset{border:0;padding:0;margin:0;min-width:0}
   clip-path:inset(50%);
   white-space:nowrap;
 }
-.cookie-policy{max-width:980px}
-.cookie-policy h1{font-size:clamp(44px,6vw,78px);line-height:1.04;margin:16px 0 34px}
-.cookie-policy h2{font-size:clamp(27px,4vw,38px);margin:34px 0 12px}
-.cookie-policy p{color:var(--mut)}
+:is(.cookie-policy,.privacy-policy){max-width:980px}
+:is(.cookie-policy,.privacy-policy) h1{font-size:clamp(44px,6vw,78px);line-height:1.04;margin:16px 0 34px}
+:is(.cookie-policy,.privacy-policy) h2{font-size:clamp(27px,4vw,38px);margin:34px 0 12px}
+:is(.cookie-policy,.privacy-policy) p,.privacy-policy li{color:var(--mut)}
+.privacy-policy h3{font-size:clamp(23px,3vw,30px)}
+.privacy-policy ul{padding-inline-start:1.35rem}
+.privacy-policy li+li{margin-top:12px}
 .cookie-policy-table{overflow-x:auto;margin:22px 0}
 .cookie-policy table{border-collapse:collapse;width:100%;min-width:620px;font-size:15px;line-height:1.55}
 .cookie-policy th,.cookie-policy td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--ln)}
 .cookie-policy th{font-weight:600}
 .cookie-policy thead th{background:var(--cream)}
 .cookie-policy code{overflow-wrap:anywhere}
-.cookie-provider-links{display:flex;flex-wrap:wrap;gap:8px 24px}
 @media(max-width:520px){
   .cookie-banner,.cookie-dialog{padding:18px}
   .cookie-actions button{flex:1}
