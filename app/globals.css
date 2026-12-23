@@ -299,6 +299,37 @@ body.tema-editoriale{--ink:#0f0e0b;--paper:#f3efe6;--cream:#e9e3d6;--gold:#c6a33
 .tema-editoriale .person-copy{padding:26px 0 26px 30px}
 .tema-editoriale .person h3{font-size:38px}.tema-editoriale .credentials,.tema-editoriale .role{font-family:var(--mono);letter-spacing:.03em;color:var(--eye)}
 .tema-editoriale .person-copy .bio{color:var(--mut)}
+@media (min-width:861px){
+  .tema-editoriale .people-grid:not(.compatta) .person-copy{align-self:start}
+  .tema-editoriale .people-grid:not(.compatta) .portrait{
+    flex:none;
+    height:auto;
+    min-height:0;
+    aspect-ratio:2/3;
+  }
+  @supports (grid-template-rows:subgrid){
+    /* Share the name, role and biography rows across the two profiles. */
+    .tema-editoriale .people-grid:not(.compatta){row-gap:0}
+    .tema-editoriale .people-grid:not(.compatta) .person{
+      grid-row:span 3;
+      grid-template-rows:subgrid;
+    }
+    .tema-editoriale .people-grid:not(.compatta) .person-media{
+      grid-area:1 / 1 / -1 / 2;
+      align-self:start;
+    }
+    .tema-editoriale .people-grid:not(.compatta) .person-copy{
+      grid-area:1 / 2 / -1 / 3;
+      display:grid;
+      grid-template-rows:subgrid;
+      align-self:stretch;
+      align-items:start;
+    }
+    .tema-editoriale .people-grid:not(.compatta) .person-copy > h3{grid-row:1}
+    .tema-editoriale .people-grid:not(.compatta) .person-copy > .role{grid-row:2}
+    .tema-editoriale .people-grid:not(.compatta) .person-copy > .bio{grid-row:3}
+  }
+}
 .tema-editoriale .steps li:before{font-family:var(--mono)}
 .tema-editoriale .steps h3{font-size:32px}
 /* tabella, elenchi */
