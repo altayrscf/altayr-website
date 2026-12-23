@@ -259,7 +259,13 @@ body.tema-editoriale{--ink:#0f0e0b;--paper:#f3efe6;--cream:#e9e3d6;--gold:#c6a33
 .tema-editoriale .hero h1{font-size:clamp(54px,6.4vw,96px);line-height:.98;letter-spacing:-.04em;margin:24px 0 26px}
 .tema-editoriale .hero .lead{color:#d6cfc0;font-size:19px;max-width:520px}
 .tema-editoriale .hero-plate{display:block}
-.tema-editoriale .hero-plate img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.tema-editoriale .hero-plate img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  mask-image:radial-gradient(ellipse closest-side, #000 38%, rgb(0 0 0 / 80%) 64%, rgb(0 0 0 / 25%) 87%, transparent 100%);
+}
 .tema-editoriale .hero-plate figcaption{font:400 11px/1.5 var(--mono);color:#8f887a;margin-top:10px;letter-spacing:.03em}
 .tema-editoriale .editorial{min-height:0;border:0;border-top:1px solid var(--gold);border-radius:0;background:none;backdrop-filter:none;padding:18px 0 0;margin-top:26px}
 .tema-editoriale .editorial:before,.tema-editoriale .editorial .rule{display:none}
